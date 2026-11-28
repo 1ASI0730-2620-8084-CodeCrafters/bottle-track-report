@@ -1470,6 +1470,42 @@ Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10
 | TS10 | T51 | Fechas del API expresadas en UTC | 2 | Crispin Valdivia, Angel Gabriel | To-Review |
 | — | T42 | Evaluación según heurísticas | 4 | Crispin Valdivia, Angel Gabriel | To-Review |
 
+<a id="5245-execution-evidence-for-sprint-review"></a>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+Las capturas se tomaron en el entorno local, con la Web Application consumiendo los Web Services y los datos persistidos en MySQL.
+
+**Monitoreo en vivo.** Las operaciones en ruta muestran su última lectura y las alertas pendientes.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+
+**Rango seguro.** El administrador configura la temperatura segura y el umbral de golpes de cada dispositivo.
+
+<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
+
+<a id="5246-services-documentation-evidence-for-sprint-review"></a>
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+
+En el Sprint 4 los Web Services pasan de 41 a 52 endpoints, documentados con OpenAPI y Scalar.
+
+| Método | Ruta (`/api/v1`) | Descripción |
+| :----- | :--------------- | :---------- |
+| POST | `/transport-operations/{id}/vehicle-assignments` | Asigna un vehículo |
+| POST | `/transport-operations/{id}/driver-assignments` | Asigna un conductor |
+| POST | `/transport-operations/{id}/starts` | Inicia la operación |
+| POST | `/transport-operations/{id}/delivery-stops/{stopId}/deliveries` | Registra el resultado de una entrega |
+| POST | `/transport-operations/{id}/delivery-stops/{stopId}/moves` | Reordena una parada |
+| POST | `/transport-operations/{id}/completions` | Completa la operación |
+| POST | `/transport-operations/{id}/cancellations` | Cancela la operación |
+| POST | `/incidents/{id}/reviews` | Inicia la revisión de una incidencia |
+| POST | `/incidents/{id}/closures` | Cierra una incidencia resuelta |
+| POST | `/iot-devices/{id}/safe-ranges` | Configura el rango seguro de un dispositivo |
+| GET | `/delivery-points/{id}/deliveries` | Consulta las entregas de un punto de entrega |
+
+Las transiciones no permitidas de una incidencia responden `409 Conflict`.
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
