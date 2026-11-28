@@ -1470,6 +1470,20 @@ Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10
 | TS10 | T51 | Fechas del API expresadas en UTC | 2 | Crispin Valdivia, Angel Gabriel | To-Review |
 | — | T42 | Evaluación según heurísticas | 4 | Crispin Valdivia, Angel Gabriel | To-Review |
 
+<a id="5245-execution-evidence-for-sprint-review"></a>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+Las capturas se tomaron en el entorno local, con la Web Application consumiendo los Web Services y los datos persistidos en MySQL.
+
+**Monitoreo en vivo.** Las operaciones en ruta muestran su última lectura y las alertas pendientes.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+
+**Rango seguro.** El administrador configura la temperatura segura y el umbral de golpes de cada dispositivo.
+
+<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
