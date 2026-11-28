@@ -1480,6 +1480,10 @@ Las capturas se tomaron en el entorno local, con la Web Application consumiendo 
 
 <img src="assets/chapter5/sprint4/app-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
 
+**Incidencias.** La incidencia avanza de reportada a en revisión, resuelta y cerrada; el reporte de la bodega aparece en la misma lista.
+
+<img src="assets/chapter5/sprint4/app-incidents.png" alt="Listado de incidencias con sus estados" width="800">
+
 **Rango seguro.** El administrador configura la temperatura segura y el umbral de golpes de cada dispositivo.
 
 <img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
