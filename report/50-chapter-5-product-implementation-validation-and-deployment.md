@@ -1484,6 +1484,12 @@ Las capturas se tomaron en el entorno local, con la Web Application consumiendo 
 
 <img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
 
+**Pedidos de la bodega.** La bodega consulta sus pedidos y reporta un problema de recepción.
+
+<img src="assets/chapter5/sprint4/app-tracking.png" alt="Pedidos de la bodega" width="800">
+
+<img src="assets/chapter5/sprint4/app-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
+
 <a id="5246-services-documentation-evidence-for-sprint-review"></a>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
