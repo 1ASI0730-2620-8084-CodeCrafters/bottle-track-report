@@ -1446,6 +1446,30 @@ El Sprint 4 completa la integración de la Web Application con los Web Services 
 
 Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10, TS14 y TS15 del Sprint 3; sus Story Points ya se contabilizaron en ese Sprint.
 
+<a id="5242-aspect-leaders-and-collaborators"></a>
+
+#### 5.2.4.2. Aspect Leaders and Collaborators.
+
+| Team Member (Last Name, First Name) | GitHub Username | Operations and Routes | IoT Monitoring | Incident Management | Fleet & Platform |
+| :---------------------------------- | :-------------- | :---: | :---: | :---: | :---: |
+| Crispin Valdivia, Angel Gabriel | FaureGalliard | C | C | C | L |
+| Cumba Rengifo, Leonardo Raul | LeonardoC72 | L | C | C | C |
+| Palacin Lazo, Gerardo Valentin | GeraldP03 | C | L | C | C |
+| Pezo Castilla, Maria Jose | MariaJosePezo | C | C | L | C |
+
+<a id="5243-sprint-backlog-4"></a>
+
+#### 5.2.4.3. Sprint Backlog 4.
+
+| Story | Task | Descripción | Horas | Responsable | Estado |
+| :---- | :--- | :---------- | :---: | :---------- | :----- |
+| TS07 | T47 | Asignar recursos, iniciar, registrar entregas, completar y cancelar operaciones | 8 | Cumba Rengifo, Leonardo Raul | To-Review |
+| TS09 | T48 | Revisar y cerrar incidencias | 4 | Pezo Castilla, Maria Jose | To-Review |
+| TS14 | T49 | Monitoreo en vivo, simulación de lecturas, alertas y rango seguro | 8 | Palacin Lazo, Gerardo Valentin | To-Review |
+| TS15 | T50 | Consulta de pedidos de la bodega y reporte de recepción | 6 | Cumba Rengifo, Leonardo Raul | To-Review |
+| TS10 | T51 | Fechas del API expresadas en UTC | 2 | Crispin Valdivia, Angel Gabriel | To-Review |
+| — | T42 | Evaluación según heurísticas | 4 | Crispin Valdivia, Angel Gabriel | To-Review |
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
