@@ -1550,7 +1550,38 @@ La facilidad de uso desde el celular y la confiabilidad de los datos son los fac
 
 La evaluación aplica las diez heurísticas de usabilidad de Nielsen sobre el Landing Page y la Web Application, con la escala de severidad del curso: 1, problema cosmético; 2, problema menor; 3, problema mayor; 4, problema muy grave. Cada problema se documenta con su descripción, la heurística que incumple, una captura y la recomendación de solución, y se resume en una tabla con las columnas #, Problema, Severidad y Heurística o principio violado.
 
-La evaluación según heurísticas pasa al Sprint 4 (tarea T42), para aplicarla sobre la versión publicada de la Web Application integrada con los Web Services.
+Se evaluó la Web Application integrada con los Web Services en el entorno local, en escritorio y en celular. El Landing Page no forma parte de esta ronda.
+
+| # | Problema | Severidad | Heurística o principio violado |
+| :-: | :------- | :-------: | :----------------------------- |
+| 1 | La lista de alertas acumula alertas antiguas y empuja las tarjetas de las operaciones fuera de la primera pantalla. | 3 | Diseño estético y minimalista |
+| 2 | En el celular, las tablas de incidencias y operaciones ocultan columnas, entre ellas el estado, sin indicar que se pueden desplazar. | 2 | Reconocimiento antes que recuerdo |
+| 3 | La tarjeta de una operación sin dispositivo IoT informa la falta pero no indica qué hacer. | 2 | Ayuda para reconocer y resolver problemas |
+| 4 | La acción para configurar el rango seguro es solo un ícono sin texto visible. | 1 | Reconocimiento antes que recuerdo |
+
+**Problema 1 (severidad 3).** La lista de alertas acumula alertas antiguas y empuja las tarjetas de las operaciones fuera de la primera pantalla.
+
+*Recomendación:* Mostrar las alertas más recientes y agrupar el resto en un historial.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Evidencia del problema 1" width="800">
+
+**Problema 2 (severidad 2).** En el celular, las tablas de incidencias y operaciones ocultan columnas, entre ellas el estado, sin indicar que se pueden desplazar.
+
+*Recomendación:* Mostrar cada fila como tarjeta en pantallas angostas.
+
+<img src="assets/chapter5/sprint4/app-mobile-incidents.png" alt="Evidencia del problema 2" width="300">
+
+**Problema 3 (severidad 2).** La tarjeta de una operación sin dispositivo IoT informa la falta pero no indica qué hacer.
+
+*Recomendación:* Indicar que el administrador debe asociar un dispositivo al vehículo.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Evidencia del problema 3" width="800">
+
+**Problema 4 (severidad 1).** La acción para configurar el rango seguro es solo un ícono sin texto visible.
+
+*Recomendación:* Agregar la etiqueta "Configurar" junto al ícono.
+
+<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Evidencia del problema 4" width="800">
 
 <a id="54-video-about-the-product"></a>
 
