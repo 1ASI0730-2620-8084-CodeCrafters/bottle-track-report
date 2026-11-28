@@ -88,6 +88,7 @@ package "Operations and Routes" {
   interface ITransportOperationRepository {
     + FindByIdWithStopsAsync(id: Guid): Task<TransportOperation?>
     + ListByOrganizationAsync(organizationId: Guid): Task<IEnumerable<TransportOperation>>
+    + ListByDeliveryPointAsync(deliveryPointId: Guid): Task<IEnumerable<TransportOperation>>
     + CountAsync(): Task<int>
   }
   interface IDeliveryPointRepository {
