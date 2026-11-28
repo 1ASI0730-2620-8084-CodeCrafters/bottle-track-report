@@ -267,6 +267,7 @@ package "Operations and Routes" {
   interface ITransportOperationRepository {
     + FindByIdWithStopsAsync(id: Guid): Task<TransportOperation>
     + ListByOrganizationAsync(organizationId: Guid): Task<IEnumerable<TransportOperation>>
+    + ListByDeliveryPointAsync(deliveryPointId: Guid): Task<IEnumerable<TransportOperation>>
     + CountAsync(): Task<int>
   }
   interface IDeliveryPointRepository {
@@ -299,6 +300,7 @@ package "IoT Monitoring" {
     + ImpactThreshold: decimal
     + Status: DeviceStatus
     + Register(serialNumber, vehicleId, safeTemperatureMin, safeTemperatureMax, impactThreshold): IotDevice
+    + ConfigureSafeRange(min, max, impactThreshold): bool
     + GoOffline(): void
     + Retire(): void
   }
@@ -373,9 +375,9 @@ package "Incident Management" {
     + ResolvedAt: DateTime?
     + Report(code, transportOperationId, deliveryStopId, reportedBy, source, type, severity, description, affectedQuantity): Incident
     + AddEvidence(fileUrl, fileType, uploadedBy): void
-    + StartReview(): void
-    + Resolve(resolution): void
-    + Close(): void
+    + StartReview(): bool
+    + Resolve(resolution): bool
+    + Close(): bool
   }
   class Evidence <<Entity>> {
     + Id: Guid
