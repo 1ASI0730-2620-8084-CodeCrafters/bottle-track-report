@@ -24,6 +24,7 @@ package "IoT Monitoring" {
     + ImpactThreshold: decimal
     + Status: DeviceStatus
     + {static} Register(serialNumber, vehicleId, safeTemperatureMin, safeTemperatureMax, impactThreshold): IotDevice
+    + ConfigureSafeRange(min, max, impactThreshold): bool
     + GoOffline(): void
     + Retire(): void
   }
