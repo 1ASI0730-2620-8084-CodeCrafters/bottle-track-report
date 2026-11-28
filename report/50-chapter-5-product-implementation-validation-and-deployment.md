@@ -1424,6 +1424,28 @@ La vista *Commits* de GitHub Insights muestra la cantidad de commits por semana 
 
 **bottle-track-report.** Angel actualizó el registro de versiones, la carátula y los diagramas de clases, y redactó la planificación y las evidencias de desarrollo del Sprint 3. Leonardo registró las entrevistas de validación, las direcciones de los Web Services publicados y el estado del despliegue, y alineó los diagramas de Operations and Routes. Gerardo reestructuró el informe en capítulos, redactó las conclusiones y las evidencias de ejecución del Sprint 3, y actualizó los diagramas de IoT Monitoring y de base de datos. Maria Jose registró los videos About-the-Product, About-the-Team y de exposición de AV2, la evidencia del despliegue y los diagramas de Fleet Management e Incident Management. Ariana registró en el Student Outcome las acciones de AV1.
 
+<a id="524-sprint-4"></a>
+
+### 5.2.4. Sprint 4
+
+<a id="5241-sprint-planning-4"></a>
+
+#### 5.2.4.1. Sprint Planning 4.
+
+El Sprint 4 completa la integración de la Web Application con los Web Services en los flujos que al cierre del Sprint 3 se mostraban como *Próximamente*, y cierra la evaluación según heurísticas.
+
+| Sprint # | Sprint 4 |
+| :------- | :------- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-13 |
+| Prepared By | Crispin Valdivia, Angel Gabriel |
+| Attendees (to planning meeting) | Crispin Valdivia, Angel Gabriel; Cumba Rengifo, Leonardo Raul; Palacin Lazo, Gerardo Valentin; Pezo Castilla, Maria Jose |
+| Sprint 3 Review Summary | Los Web Services quedaron implementados en los cinco bounded contexts, pero parte de las acciones del supervisor y de la bodega todavía no estaban integradas en la Web Application. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | *Nuestro enfoque está en* que el supervisor complete la operación, el monitoreo y las incidencias, y que la bodega siga su pedido, sobre los Web Services.<br>*Creemos que esto entrega* información trazable al supervisor de flota y certeza sobre sus pedidos al responsable de la bodega.<br>*Esto se confirmará cuando* el supervisor convierta una alerta de carga en una incidencia con un solo clic, la lleve hasta *Cerrada* en máximo 6 clics y la bodega reporte un problema de recepción en menos de 2 minutos. |
+
+Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10, TS14 y TS15 del Sprint 3; sus Story Points ya se contabilizaron en ese Sprint.
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
