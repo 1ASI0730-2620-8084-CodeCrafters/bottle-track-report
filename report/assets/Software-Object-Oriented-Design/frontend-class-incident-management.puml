@@ -110,6 +110,8 @@ package "Incident Management" {
     + createIncident(incidentResource): Promise
     + addEvidence(incidentId, evidenceResource): Promise
     + resolveIncident(incidentId, resolution): Promise
+    + startIncidentReview(incidentId): Promise
+    + closeIncident(incidentId): Promise
   }
   class IncidentAssembler <<Assembler>> {
     + {static} toEntityFromResource(resource, operations): Incident

@@ -32,9 +32,9 @@ package "Incident Management" {
     + ResolvedAt: DateTime?
     + {static} Report(code, transportOperationId, deliveryStopId, reportedBy, source, type, severity, description, affectedQuantity): Incident
     + AddEvidence(fileUrl, fileType, uploadedBy): void
-    + StartReview(): void
-    + Resolve(resolution): void
-    + Close(): void
+    + StartReview(): bool
+    + Resolve(resolution): bool
+    + Close(): bool
   }
   class Evidence <<Entity>> {
     + Id: Guid
