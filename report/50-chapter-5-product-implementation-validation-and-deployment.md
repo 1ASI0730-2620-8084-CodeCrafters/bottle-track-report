@@ -1488,6 +1488,12 @@ Las capturas se tomaron en el entorno local, con la Web Application consumiendo 
 
 <img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
 
+**Pedidos de la bodega.** La bodega consulta sus pedidos y reporta un problema de recepción.
+
+<img src="assets/chapter5/sprint4/app-tracking.png" alt="Pedidos de la bodega" width="800">
+
+<img src="assets/chapter5/sprint4/app-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
+
 <a id="5246-services-documentation-evidence-for-sprint-review"></a>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
@@ -1542,7 +1548,7 @@ Al finalizar las tareas se formulan las siguientes preguntas:
 
 ### 5.3.2. Registro de Entrevistas.
 
-El registro sigue el mismo formato de la sección 2.2.2. Las entrevistas las realizó Leonardo Cumba el 2026-11-11, de forma virtual, con participantes de las entrevistas de Needfinding, para contrastar su situación actual con la experiencia que ofrece BottleTrack. En este Sprint se entrevistó a un representante del segmento de empresas distribuidoras de bebidas y a dos del segmento de bodegas y minimarkets; el segmento de supervisores o encargados de flota no fue entrevistado. Cada entrevista se grabó en un video independiente publicado en YouTube, por lo que todas inician en el minuto 00:00:00.
+El registro sigue el mismo formato de la sección 2.2.2. Las entrevistas las realizó Leonardo Cumba de forma virtual, las tres primeras el 2026-11-11 con participantes de las entrevistas de Needfinding, para contrastar su situación actual con la experiencia que ofrece BottleTrack. En el Sprint 3 se entrevistó a un representante del segmento de empresas distribuidoras de bebidas y a dos del segmento de bodegas y minimarkets, y en el Sprint 4 Leonardo Cumba sumó un tercer representante de este último segmento; el segmento de supervisores o encargados de flota no fue entrevistado. Cada entrevista se grabó en un video independiente publicado en YouTube, por lo que todas inician en el minuto 00:00:00.
 
 **Segmento Objetivo 1: Empresas distribuidoras de bebidas**
 
@@ -1562,6 +1568,7 @@ Destaca la utilidad de BottleTrack para consultar el avance de las entregas, org
 | :- | :------------------ | :--- | :------- | :--------- | :--- | :--- | :----- | :------- |
 | 1 | Arturo Axel Saravia Huaricancha | 20 años | Los Olivos | <img src="assets/chapter5/validation/validation-arturo-saravia.png" alt="Entrevista de validación con Arturo Axel Saravia Huaricancha"> | https://youtu.be/5J2oE865qiQ | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQBQhlyaNeH1TpWe_qFk0XUJAQ4z-tY45OPNsEuGrl7XT84?e=QMn4Yt | 00:00:00 | 07:59 |
 | 2 | Leo Giovany Yañez Santos | 23 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-leo-yanez.png" alt="Entrevista de validación con Leo Giovany Yañez Santos"> | https://youtu.be/8L-3LssywR0 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQCQ_lI4W8X8RZr_zedOGRpUASpY9qL7egQh7wo4TbxStq0?e=SRhDg8 | 00:00:00 | 07:48 |
+| 3 | Alejandro Miguel Quispe Rafael | 20 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-alejandro-quispe.png" alt="Entrevista de validación con Alejandro Miguel Quispe Rafael"> | https://youtu.be/QsUzPMgWado | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQBwtFe2EvUaQ7oMTPH620dxATNhPE8stbSxY2dI3z5i_wA?e=G3xoq1 | 00:00:00 | 08:41 |
 
 *Resumen de entrevista 1:*
 
@@ -1570,6 +1577,10 @@ Arturo, responsable de bodega, coordina sus pedidos mediante WhatsApp y llamadas
 *Resumen de entrevista 2:*
 
 Leo participa en la revisión de existencias, la reposición de productos y la recepción de mercadería. Identifica como dificultades la llegada simultánea de proveedores y las diferencias entre las cantidades solicitadas y las recibidas. Valora consultar las entregas en un solo lugar para coordinar al personal sin descuidar la atención al público, y propone filtros por proveedor y fecha, avisos sobre cambios en las cantidades y claridad en las marcas, presentaciones y unidades de los productos. Su disposición a utilizar BottleTrack depende de su facilidad de uso desde el celular y de la confiabilidad de la información.
+
+*Resumen de entrevista 3:*
+
+Alejandro Miguel Quispe Rafael, encargado de un minimarket, realiza pedidos de bebidas dos o tres veces por semana mediante WhatsApp o directamente con los vendedores. Registra sus pedidos en un cuaderno y revisa las cantidades y el estado de los productos al recibirlos. Entre sus principales dificultades se encuentran los retrasos, las entregas incompletas y la falta de información sobre la hora de llegada, lo que afecta sus ventas y la organización del negocio. Además, gestionar reclamos resulta complicado porque los registros están dispersos entre mensajes, fotografías y comprobantes. Considera que BottleTrack podría ayudarlo a consultar el estado de sus pedidos, recibir avisos sobre las entregas y registrar incidencias con fotografías. Estaría dispuesto a utilizarlo si es sencillo, funciona desde su celular y mantiene información actualizada y confiable.
 
 **Conclusiones de las entrevistas de validación**
 
@@ -1582,7 +1593,7 @@ Las oportunidades de mejora que se desprenden de las entrevistas son:
 - Permitir el registro de reclamos con fotografías y el seguimiento de su atención.
 - Ofrecer reportes por fecha y por ruta, y filtros por proveedor y fecha.
 
-La facilidad de uso desde el celular y la confiabilidad de los datos son los factores que más pesan en la adopción. Estos hallazgos coinciden con las funciones que pasan al siguiente Sprint, en particular el seguimiento de pedidos de la bodega con el reporte de problemas de recepción y el registro del resultado de cada entrega.
+La facilidad de uso desde el celular y la confiabilidad de los datos son los factores que más pesan en la adopción. Estos hallazgos orientaron el Sprint 4, que integró el seguimiento de pedidos de la bodega con el reporte de problemas de recepción y el registro del resultado de cada entrega. Los avisos de retraso, las fotografías en los reclamos de la bodega y los filtros por proveedor y fecha quedan como mejoras pendientes. El segmento de supervisores o encargados de flota no cuenta todavía con una entrevista de validación.
 
 <a id="533-evaluaciones-segun-heuristicas"></a>
 

@@ -31,7 +31,7 @@ El video de Needfinding del Sprint 1 reúne las seis primeras entrevistas regist
 | 7 | Leo Giovany Yañez Santos | Bodegas y minimarkets | https://youtu.be/mhshFB1vwnY | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311912_upc_edu_pe/IQBojonPPXthQZqzYym1KU4AAaZRMaqOFJhhf7FbnKeIYyU?e=J1wLT6 | 00:00:00 | 03:00 |
 | 8 | Alma Rosa Rodríguez Chota | Bodegas y minimarkets | https://youtu.be/ZyPTcwYRRyk | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211c201_upc_edu_pe/IQB1G5FzKF5WTI8rIznLyzZXARsgezdS_X1Mothtyj9vjKo?e=fUwC72 | 00:03:00 | 11:32 |
 
-**Entrevistas de validación del Sprint 3**
+**Entrevistas de validación**
 
 Las entrevistas de validación registradas en la sección 5.3.2 se publicaron en YouTube y en Stream, un video por entrevista.
 
@@ -40,6 +40,7 @@ Las entrevistas de validación registradas en la sección 5.3.2 se publicaron en
 | 1 | Luis Angel Tufiño Argüelles | Empresas distribuidoras de bebidas | https://youtu.be/vnJYp37qBu0 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQC9yUXuWoRUSKpMfjLdD3B_AeOvKKw-zTBHkJ7hKNipzQo?e=AQkCxJ | 00:00:00 | 13:32 |
 | 2 | Arturo Axel Saravia Huaricancha | Bodegas y minimarkets | https://youtu.be/5J2oE865qiQ | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQBQhlyaNeH1TpWe_qFk0XUJAQ4z-tY45OPNsEuGrl7XT84?e=QMn4Yt | 00:00:00 | 07:59 |
 | 3 | Leo Giovany Yañez Santos | Bodegas y minimarkets | https://youtu.be/8L-3LssywR0 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQCQ_lI4W8X8RZr_zedOGRpUASpY9qL7egQh7wo4TbxStq0?e=SRhDg8 | 00:00:00 | 07:48 |
+| 4 | Alejandro Miguel Quispe Rafael | Bodegas y minimarkets | https://youtu.be/QsUzPMgWado | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQBwtFe2EvUaQ7oMTPH620dxATNhPE8stbSxY2dI3z5i_wA?e=G3xoq1 | 00:00:00 | 08:41 |
 
 <hr>
 
