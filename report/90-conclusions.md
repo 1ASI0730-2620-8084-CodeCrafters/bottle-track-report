@@ -20,7 +20,13 @@
 
 5. En el Sprint 3 la distribución del trabajo por bounded context se trasladó al backend: los Web Services implementan los cinco contextos con 41 endpoints y doce tablas en MySQL. La integración con la Web Application quedó parcial, por lo que las acciones de estado de las operaciones, el monitoreo en vivo y el seguimiento de la bodega pasan al Sprint 4 y se comunican en la aplicación con el aviso Próximamente.
 
-6. Las entrevistas de validación confirmaron el valor de centralizar el seguimiento de las entregas y señalaron qué priorizar: estados y cantidades claros, avisos de retrasos, reclamos con fotografías y el uso desde el celular.
+6. Las entrevistas de validación, con un representante de las distribuidoras y tres de las bodegas y minimarkets, confirmaron el valor de centralizar el seguimiento de las entregas y señalaron qué priorizar: estados y cantidades claros, avisos de retrasos, reclamos con fotografías y el uso desde el celular. El segmento de supervisores de flota no fue validado, por lo que los flujos de monitoreo e incidencias carecen todavía de evidencia de usuario.
+
+7. El Sprint 4 completó la integración pendiente: el ciclo de vida de las operaciones, la revisión y el cierre de las incidencias, el monitoreo con sus alertas y el rango seguro, y el seguimiento de pedidos de la bodega consumen los Web Services, que pasan de 41 a 52 endpoints. Con ello los flujos de los tres roles se completan en el entorno local sin el aviso Próximamente.
+
+8. La evaluación según heurísticas mostró que una funcionalidad completa no basta: la acumulación de alertas, las tablas recortadas en el celular y las acciones sin texto visible afectan el uso diario y definen las siguientes mejoras de la interfaz.
+
+9. La principal dificultad del proyecto fue la gestión del tiempo: las entrevistas de validación, la evidencia de colaboración y las métricas de los Sprint Goals se completaron al final, cuando podían haberse registrado durante cada Sprint.
 
 ### Recomendaciones
 
@@ -30,9 +36,15 @@
 
 3. Mantener la trazabilidad entre las secciones del informe cada vez que cambia una decisión. Tras la revisión de AV1, el equipo alineó los segmentos objetivo, los User Personas, las User Stories, el Landing Page y la arquitectura alrededor de las mismas tres decisiones: tres segmentos, el conductor como actor que no usa la aplicación y el monitoreo IoT dentro del alcance con lecturas simuladas.
 
-4. Desplegar los Web Services al inicio del Sprint 4 y publicar la Web Application integrada con ellos, para validar los flujos de los tres roles sobre la aplicación publicada y no solo en el entorno local.
+4. Desplegar cada incremento apenas se integra, y validar los flujos de los tres roles sobre la versión publicada y no solo en el entorno local.
 
 5. Acordar y probar el contrato de cada endpoint junto con la vista que lo consume dentro del mismo Sprint, para que una funcionalidad implementada en el backend no quede sin integrar en la Web Application.
+
+6. Agendar las entrevistas de validación desde el inicio del Sprint, en especial con los perfiles de menor disponibilidad como los supervisores de flota.
+
+7. Registrar las evidencias de colaboración y las métricas de cada Sprint Goal mientras el Sprint está en curso, y no al preparar la entrega.
+
+8. Atender en la siguiente iteración los hallazgos de la evaluación según heurísticas, empezando por el de mayor severidad.
 
 <a id="video-about-the-team"></a>
 
