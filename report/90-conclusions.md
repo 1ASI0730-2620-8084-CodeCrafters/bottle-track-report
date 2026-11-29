@@ -18,9 +18,15 @@
 
 4. La revisión de AV1 mostró que cumplir la forma exacta de cada artefacto pesa tanto como su contenido. Por ello, el equipo reescribió el Problem Statement con la plantilla Brand new initiative, completó el Lean UX Canvas, analizó las entrevistas con variables y porcentajes, reordenó el Product Backlog según el valor para el negocio y rehízo los diagramas de clases y de base de datos con una sola convención de nombres en inglés.
 
-5. En el Sprint 3 la distribución del trabajo por bounded context se trasladó al backend: los Web Services implementan los cinco contextos con 39 endpoints y doce tablas en MySQL. La integración con la Web Application quedó parcial, por lo que las acciones de estado de las operaciones, el monitoreo en vivo y el seguimiento de la bodega pasan al Sprint 4 y se comunican en la aplicación con el aviso Próximamente.
+5. En el Sprint 3 la distribución del trabajo por bounded context se trasladó al backend: los Web Services implementan los cinco contextos con 41 endpoints y doce tablas en MySQL. La integración con la Web Application quedó parcial, por lo que las acciones de estado de las operaciones, el monitoreo en vivo y el seguimiento de la bodega pasan al Sprint 4 y se comunican en la aplicación con el aviso Próximamente.
 
-6. Las entrevistas de validación confirmaron el valor de centralizar el seguimiento de las entregas y señalaron qué priorizar: estados y cantidades claros, avisos de retrasos, reclamos con fotografías y el uso desde el celular.
+6. Las entrevistas de validación, con un representante de las distribuidoras y tres de las bodegas y minimarkets, confirmaron el valor de centralizar el seguimiento de las entregas y señalaron qué priorizar: estados y cantidades claros, avisos de retrasos, reclamos con fotografías y el uso desde el celular. El segmento de supervisores de flota no fue validado, por lo que los flujos de monitoreo e incidencias carecen todavía de evidencia de usuario.
+
+7. El Sprint 4 completó la integración pendiente: el ciclo de vida de las operaciones, la revisión y el cierre de las incidencias, el monitoreo con sus alertas y el rango seguro, y el seguimiento de pedidos de la bodega consumen los Web Services, que pasan de 41 a 52 endpoints. Con ello los flujos de los tres roles se completan en el entorno local sin el aviso Próximamente.
+
+8. La evaluación según heurísticas mostró que una funcionalidad completa no basta: la acumulación de alertas, las tablas recortadas en el celular y las acciones sin texto visible afectan el uso diario y definen las siguientes mejoras de la interfaz.
+
+9. La principal dificultad del proyecto fue la gestión del tiempo: las entrevistas de validación, la evidencia de colaboración y las métricas de los Sprint Goals se completaron al final, cuando podían haberse registrado durante cada Sprint.
 
 ### Recomendaciones
 
@@ -30,9 +36,15 @@
 
 3. Mantener la trazabilidad entre las secciones del informe cada vez que cambia una decisión. Tras la revisión de AV1, el equipo alineó los segmentos objetivo, los User Personas, las User Stories, el Landing Page y la arquitectura alrededor de las mismas tres decisiones: tres segmentos, el conductor como actor que no usa la aplicación y el monitoreo IoT dentro del alcance con lecturas simuladas.
 
-4. Desplegar los Web Services al inicio del Sprint 4 y publicar la Web Application integrada con ellos, para validar los flujos de los tres roles sobre la aplicación publicada y no solo en el entorno local.
+4. Desplegar cada incremento apenas se integra, y validar los flujos de los tres roles sobre la versión publicada y no solo en el entorno local.
 
 5. Acordar y probar el contrato de cada endpoint junto con la vista que lo consume dentro del mismo Sprint, para que una funcionalidad implementada en el backend no quede sin integrar en la Web Application.
+
+6. Agendar las entrevistas de validación desde el inicio del Sprint, en especial con los perfiles de menor disponibilidad como los supervisores de flota.
+
+7. Registrar las evidencias de colaboración y las métricas de cada Sprint Goal mientras el Sprint está en curso, y no al preparar la entrega.
+
+8. Atender en la siguiente iteración los hallazgos de la evaluación según heurísticas, empezando por el de mayor severidad.
 
 <a id="video-about-the-team"></a>
 
@@ -40,9 +52,9 @@
 
 El video About-the-Team presenta a los integrantes de CodeCrafters, su motivación para construir BottleTrack y la forma en que el equipo trabajó en cada Sprint, incluyendo los testimonios que sustentan el Student Outcome. Tiene una duración aproximada de 5 minutos más 1 minuto por integrante, se publica en Microsoft Stream y en YouTube, y se incrusta en la sección *The team* del Landing Page.
 
-| Video | Nombre del archivo | Duración | URL |
-| :---- | :----------------- | :------- | :-- |
-| About-the-Team | upc-pre-202620-1asi0730-8084-codecrafters-about-the-team-sprint-3 | 06:45 | [Ver video en YouTube](https://youtu.be/jtTP8YT2dOU) |
+| Video | Nombre del archivo | Duración | YouTube | Stream |
+| :---- | :----------------- | :------- | :--- | :--- |
+| About-the-Team | upc-pre-202620-1asi0730-8084-codecrafters-about-the-team-sprint-3 | 06:45 | https://youtu.be/jtTP8YT2dOU | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQB1Nn2uuuttSrKe-LkjjCQXAc8s5jLVKOoBDVqAAVvmKy0?e=1mY1pq |
 
 <img src="assets/chapter5/videos/about-the-team-youtube.png" alt="Video About-the-Team publicado en YouTube" width="800">
 

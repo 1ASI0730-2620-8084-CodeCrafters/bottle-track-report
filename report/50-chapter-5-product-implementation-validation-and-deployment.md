@@ -38,7 +38,7 @@ A continuación se indican los productos de software que utiliza el equipo, el p
 | Figma | Wireframes, Mock-ups y Prototypes del Landing Page y de la Web Application. | https://www.figma.com |
 | FigJam | Wireflow Diagrams. | https://www.figma.com/figjam |
 | Graphviz | User Flow Diagrams elaborados como Diagram-as-Code en lenguaje DOT. | https://graphviz.org |
-| Structurizr DSL y Structurizr Playground | Diagramas de arquitectura de software bajo el C4 Model. | https://playground.structurizr.com |
+| PlantUML y C4-PlantUML | Diagramas de arquitectura de software bajo el C4 Model, de clases y de base de datos. | https://plantuml.com |
 | PlantUML | Diagramas UML de clases y diagrama de base de datos, elaborados como Diagram-as-Code. | https://plantuml.com |
 
 **Software Development**
@@ -225,7 +225,7 @@ El proveedor de nube y la instancia de MySQL se seleccionarán y documentarán e
 | Sprint 0 Review Summary | Es el primer Sprint del proyecto, por lo que no existe un Sprint anterior que revisar. |
 | Sprint 0 Retrospective Summary | Es el primer Sprint del proyecto, por lo que no existe una retrospectiva anterior. |
 | **Sprint Goal & User Stories** | |
-| Sprint 1 Goal | *Nuestro enfoque está en* que los visitantes de cada segmento objetivo comprendan la propuesta de BottleTrack y encuentren su camino hacia la aplicación.<br>*Creemos que esto entrega* claridad sobre el problema que resolvemos y un punto de entrada propio a los administradores de distribuidoras y a los supervisores de flota.<br>*Esto se confirmará cuando* el Landing Page esté publicado, pueda recorrerse en inglés y en español desde escritorio y móvil, y cada segmento tenga su llamada a la acción. |
+| Sprint 1 Goal | *Nuestro enfoque está en* que los visitantes comprendan en el sitio web cómo BottleTrack responde a sus necesidades y lleguen a la aplicación web, donde cada usuario ingrese según su rol y el administrador organice a las personas y los datos de su empresa.<br>*Creemos que esto entrega* claridad sobre la propuesta y un camino de entrada propio a los visitantes de distribuidoras, supervisión de flota y bodegas; control sobre quién usa la plataforma y con qué permisos al administrador de la distribuidora; y un acceso propio y seguro a su información al supervisor de flota y al responsable de la bodega.<br>*Esto se confirmará cuando*, en los productos publicados: cada visitante llegue desde la sección de su segmento a la aplicación web con 1 clic, y pueda leer el 100 % del sitio web en español o inglés, también desde un celular sin desplazamiento horizontal; el administrador registre un usuario con su rol y actualice los datos de su empresa en menos de 3 minutos; y el 100 % de los usuarios de prueba de cada rol inicie sesión, consulte su perfil, vea solo las opciones de su rol y cierre su sesión. |
 | Sprint 1 Velocity | 27 |
 | Sum of Story Points | 27 |
 
@@ -270,6 +270,8 @@ El Sprint 1 comprometió las User Stories del Landing Page y las de acceso e ide
 | US08 | Asignar rol a usuario | T01 | Role assignment implementation | Implementar la asignación del rol de administrador o supervisor. | 5 | Palacin Lazo, Gerardo Valentin | To-do |
 | US09 | Gestionar información de empresa | T01 | Company settings UI design | Diseñar en Figma la vista de configuración de la empresa. | 4 | Pezo Castilla, Maria Jose | Done |
 | US09 | Gestionar información de empresa | T02 | Company settings implementation | Implementar el formulario y el servicio para actualizar los datos de la empresa. | 5 | Pezo Castilla, Maria Jose | To-do |
+
+Al cierre del Sprint, 11 tareas están en **Done** y 6 en **To-do**. Las tareas en **To-do** corresponden a las historias US04 a US09, que pasaron al Sprint 2; por eso en el tablero esas historias figuran en la lista *Sprint 2 - Done* y la lista *Sprint 1 - Done* contiene las historias US01, US02 y US03.
 
 <a id="52x4-development-evidence-for-sprint-review"></a>
 
@@ -412,7 +414,7 @@ Para el Sprint 2 el equipo acordó que todos los integrantes participen con comm
 | Sprint 1 Review Summary | En el Sprint 1 se publicó el Landing Page v0.1.0 en GitHub Pages y se completaron las User Stories US01, US02 y US03. La revisión de AV1 señaló que el Landing Page no mostraba medios de contacto, redes sociales ni capturas de la aplicación, que el informe conservaba textos pendientes y que el segmento de conductores no correspondía a un usuario de la aplicación. Las historias de acceso US04 a US09 quedaron pendientes de implementación. |
 | Sprint 1 Retrospective Summary | El equipo valoró el design system y el uso de GitFlow desde el primer día. Como aspectos a mejorar identificó que el código se concentró en un solo integrante y que se entregaron secciones con textos pendientes. Se acordó que cada integrante lidere un bounded context de la Frontend Web Application en su propia rama, que ninguna sección se entregue con contenido pendiente y que las correcciones de AV1 se resuelvan dentro del Sprint 2. |
 | **Sprint Goal & User Stories** | |
-| Sprint 2 Goal | *Nuestro enfoque está en* que el administrador gestione los usuarios y los recursos de su empresa; que el supervisor de flota planifique una operación de transporte con sus recursos, siga sus entregas y la carga con lecturas IoT, y registre las incidencias con evidencia; y que el responsable de la bodega consulte el estado de su pedido, todo desde la Frontend Web Application.<br>*Creemos que esto entrega* orden y control sobre su empresa al administrador de la distribuidora, visibilidad del estado de cada entrega y de la carga al supervisor de flota, y certeza sobre la llegada de su pedido al responsable de la bodega.<br>*Esto se confirmará cuando* el administrador registre un vehículo y un conductor; el supervisor cree y ejecute una operación y atienda una alerta de la carga registrando una incidencia; y la bodega consulte su pedido. Los tres flujos deben completarse sin errores en la aplicación publicada en Vercel, a la que cada segmento llega desde la llamada a la acción de su Landing Page. |
+| Sprint 2 Goal | *Nuestro enfoque está en* que los visitantes reconozcan en el sitio web el beneficio para su perfil y puedan contactarnos, y que en la aplicación web el administrador organice su empresa y sus recursos, el supervisor de flota gestione la jornada de reparto y la bodega siga su pedido y reporte problemas de recepción.<br>*Creemos que esto entrega* información suficiente para evaluar BottleTrack y un medio para pedir una demostración a los visitantes de cada segmento; orden y control sobre sus usuarios, flota, dispositivos de carga e indicadores al administrador de la distribuidora; visibilidad de sus operaciones, entregas, incidencias, estado de la carga e historial al supervisor de flota; y certeza sobre su pedido y una forma de informar faltantes o productos dañados al responsable de la bodega o minimarket.<br>*Esto se confirmará cuando*, en los productos publicados: cada visitante encuentre los beneficios de su perfil y llegue a la aplicación web con 1 clic, y pueda enviar una consulta en menos de 2 minutos; el administrador registre un vehículo y un conductor en menos de 2 minutos; el supervisor cree una operación con vehículo, conductor y tres entregas en menos de 5 minutos, y convierta una alerta de carga en una incidencia con un máximo de 3 clics; la bodega vea su pedido con 1 clic desde el menú y reporte un problema de recepción en menos de 2 minutos; y los recorridos de los tres roles se completen sin errores en el 100 % de las pruebas. |
 | Sprint 2 Velocity | 143 |
 | Sum of Story Points | 143 |
 
@@ -574,7 +576,7 @@ En el repositorio del Landing Page se aplicaron las correcciones de AV1 y se pub
 
 Al cierre del Sprint 2 la Frontend Web Application v1.0.0 se encuentra publicada en https://frontend-web-aplication.vercel.app. La aplicación ofrece una experiencia distinta para cada rol: el administrador gestiona los usuarios, la empresa, la flota y los dispositivos IoT; el supervisor de flota planifica y ejecuta las operaciones, monitorea la carga y registra las incidencias; y el responsable de la bodega sigue sus pedidos y reporta los problemas de recepción. Las vistas que siguen se capturaron con los datos del fake API y el idioma español; la aplicación cambia a inglés desde el selector de idioma.
 
-El recorrido de la aplicación con los tres roles se muestra en el video de exposición de TB1, publicado en Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQB1u3FFP1TITYZ6Tj6d4ynQAcF7YM7w-LCNJYLUWoZkpE0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8x6kZa
+El recorrido de la aplicación con los tres roles se muestra en el video de exposición de TB1, publicado en Microsoft Stream y en YouTube. Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQB1u3FFP1TITYZ6Tj6d4ynQAcF7YM7w-LCNJYLUWoZkpE0?e=8x6kZa. YouTube: https://youtu.be/JA8pDU0TrbU.
 
 **Inicio de sesión**
 
@@ -805,7 +807,7 @@ La planificación consideró las Technical Stories TS01 a TS15 del Product Backl
 | Sprint 2 Review Summary | En el Sprint 2 se publicó una nueva versión del Landing Page y la primera versión de la Frontend Web Application. Se implementaron las vistas de autenticación, usuarios, empresa, flota, operaciones, entregas, incidencias, monitoreo IoT y seguimiento de pedidos para bodegas, sobre un fake API. También se incorporaron las correcciones de AV1 en el Landing Page. La implementación de los Web Services quedó para el Sprint 3. |
 | Sprint 2 Retrospective Summary | La distribución del frontend por bounded context permitió la participación de los cinco integrantes. Para el Sprint 3 el equipo acordó mantener esa distribución, definir los contratos del API antes de integrar las vistas, distribuir las pruebas entre líderes y colaboradores y reservar tiempo para la documentación, el despliegue y la validación con usuarios. |
 | **Sprint Goal & User Stories** | |
-| Sprint 3 Goal | *Nuestro enfoque está en* que el administrador de la distribuidora mantenga de forma permanente sus usuarios, vehículos y conductores; en que el supervisor de flota planifique, ejecute y dé seguimiento a sus operaciones de transporte, con sus entregas, incidencias y alertas de carga en riesgo; y en que el responsable de la bodega consulte el estado de su pedido y reporte los problemas de recepción.<br>*Creemos que esto entrega* control confiable de sus recursos al administrador de la empresa distribuidora, información actualizada y trazable de cada operación al supervisor de flota, y certeza sobre sus pedidos con un canal directo para reportar faltantes o productos dañados al responsable de la bodega o minimarket.<br>*Esto se confirmará cuando* el administrador registre un vehículo y un conductor que sigan disponibles al volver a ingresar; el supervisor complete una operación de principio a fin, desde su creación hasta el cierre de sus entregas, y convierta una alerta de carga en una incidencia; y la bodega consulte su pedido y reporte un problema de recepción que el supervisor pueda ver. Los tres flujos deben ejecutarse sin errores en la aplicación publicada (100 % de los casos de aceptación) y al menos tres representantes de cada segmento deben completar su flujo principal en las entrevistas de validación. |
+| Sprint 3 Goal | *Nuestro enfoque está en* que los visitantes conozcan BottleTrack en acción desde el sitio web; que los usuarios de la aplicación web trabajen con información que se conserva y se comparte entre sus roles; y que los developers puedan conectar otras soluciones con las funciones de BottleTrack apoyándose en su documentación.<br>*Creemos que esto entrega* una visión clara del producto y de su equipo, y un acceso directo según su perfil, a los visitantes del sitio web; control confiable sobre sus usuarios, empresa, vehículos, conductores e indicadores al administrador de la distribuidora; información actualizada y trazable de sus operaciones, entregas, ubicaciones, incidencias con evidencia, alertas de carga e historial al supervisor de flota; certeza sobre su pedido y un canal directo para reportar faltantes o productos dañados al responsable de la bodega o minimarket; y la posibilidad de usar de forma segura las funciones de acceso, administración, flota, operaciones, entregas, incidencias, monitoreo, historial, mapas y seguimiento de pedidos, y de probarlas antes de integrarlas, a los developers.<br>*Esto se confirmará cuando*, en los productos publicados: cada visitante pueda ver los videos del producto y del equipo y llegar desde la sección de su segmento a la aplicación web con 1 clic, en español o inglés y también desde un celular; el administrador registre un vehículo y un conductor en menos de 3 minutos y ambos sigan disponibles al volver a ingresar, en el 100 % de las pruebas; el supervisor cree una operación con vehículo, conductor y tres entregas en menos de 5 minutos, y convierta una alerta de carga en una incidencia en menos de 1 minuto; la bodega consulte su pedido y reporte un problema de recepción en menos de 2 minutos, y el supervisor lo vea en menos de 1 minuto, sin llamadas ni mensajes por WhatsApp; un developer ajeno al equipo, usando solo la documentación publicada, obtenga acceso, registre un vehículo y luego lo consulte en menos de 15 minutos; y al menos 9 usuarios de la aplicación web, 3 por cada rol, logren su tarea principal sin ayuda. |
 | Sprint 3 Velocity | 96 Story Points |
 | Sum of Story Points | 96 |
 
@@ -1165,6 +1167,38 @@ Las capturas muestran la Frontend Web Application consumiendo los Web Services e
 
 <img src="assets/chapter5/sprint3/app-tracking.png" alt="Vista Mis pedidos de la bodega con el aviso Próximamente" width="800">
 
+**Web Services en ejecución.** Las peticiones siguientes se ejecutaron desde Scalar contra los Web Services publicados en Railway, con las cuentas de prueba del equipo y los datos persistidos en MySQL. Hay una petición por bounded context; en cada una se ven el código de respuesta y el cuerpo JSON que devuelve el servicio. Las capturas se conservan en `assets/chapter5/sprint3/web-services-evidence/`.
+
+**Identity and Access Management.** `POST /api/v1/tokens` valida las credenciales del supervisor de flota y responde `200 OK` con los datos del usuario, su empresa, su rol y el token JWT, que aparece truncado.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-request-iam.png" alt="Respuesta 200 OK de POST /api/v1/tokens con el usuario autenticado y su token" width="800">
+
+**Fleet Management.** `GET /api/v1/vehicles?organizationId=…` responde `200 OK` con los vehículos de la empresa, cada uno con su placa, marca, modelo, capacidad en cajas y estado.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-request-fleet.png" alt="Respuesta 200 OK de GET /api/v1/vehicles con la lista de vehículos de la empresa" width="800">
+
+**Operations and Routes.** `GET /api/v1/transport-operations?organizationId=…` responde `200 OK` con las operaciones de la empresa. La operación `OP-00001`, "Reparto sur de Lima", está en estado `pending` y todavía sin vehículo ni conductor, y se devuelve con sus paradas.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-request-operations.png" alt="Respuesta 200 OK de GET /api/v1/transport-operations con la operación OP-00001 y sus paradas" width="800">
+
+**IoT Monitoring.** `GET /api/v1/iot-devices` responde `200 OK` con los dispositivos `BT-IOT-0001` y `BT-IOT-0002`, cada uno con su rango seguro de temperatura, de 2.00 a 8.00, y su umbral de impacto de 3.50.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-request-iot.png" alt="Respuesta 200 OK de GET /api/v1/iot-devices con los dispositivos y sus rangos seguros" width="800">
+
+**Incident Management.** `GET /api/v1/incidents?transportOperationId=…` responde `200 OK` con la incidencia `INC-00001`, "Tres botellas rotas durante la descarga", de severidad alta y ya resuelta, con su resolución y sus evidencias.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-request-incidents.png" alt="Respuesta 200 OK de GET /api/v1/incidents con la incidencia INC-00001, su resolución y sus evidencias" width="800">
+
+**Casos de error.** Las validaciones del servicio se comprueban con dos solicitudes que deben ser rechazadas. En la primera, `POST /api/v1/tokens` con una contraseña incorrecta responde `401 Unauthorized` en formato `ProblemDetails`, con el mensaje "El correo o la contraseña no son correctos.". En la segunda, `POST /api/v1/vehicles` con una placa que ya existe, `BCD-456`, responde `409 Conflict` con el detalle "Ya existe un vehículo registrado con esta placa.".
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-error-401.png" alt="Respuesta 401 Unauthorized de POST /api/v1/tokens con credenciales incorrectas" width="800">
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-error-409.png" alt="Respuesta 409 Conflict de POST /api/v1/vehicles con una placa repetida" width="800">
+
+**Pruebas automáticas.** El proyecto `BottleTrack.API.Tests` contiene pruebas unitarias de las reglas de dominio y pruebas de integración de los endpoints, que se ejecutan sobre una base de datos SQLite en memoria. Ejecutadas con `dotnet test BottleTrack.API.Tests/BottleTrack.API.Tests.csproj` sobre la rama `main` (versión 2.0.0, la publicada en Railway), las 31 pruebas terminan con éxito: *total: 31; failed: 0; succeeded: 31*.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/api-tests.png" alt="Resultado de dotnet test con las 31 pruebas de los Web Services exitosas" width="800">
+
 <a id="5236-services-documentation-evidence-for-sprint-review"></a>
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review.
@@ -1187,6 +1221,10 @@ Cada tabla indica el verbo HTTP, la ruta, el propósito, los parámetros de ruta
 
 **Identity and Access Management** (11 endpoints)
 
+Documentación publicada: [Tokens](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/tokens), [Organizations](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/organizations), [Users](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/users) y [Roles](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/roles).
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-iam.png" alt="Scalar con los endpoints de Organizations, Roles, Tokens y Users expandidos" width="800">
+
 | Verbo | Endpoint | Descripción | Parámetros | Respuestas |
 | :----- | :---------------------------- | :--------------------------------- | :--------------- | :---------- |
 | POST | `/api/v1/tokens` | Valida el correo y la contraseña y devuelve el usuario autenticado con su token JWT. | cuerpo JSON | 200, 401 |
@@ -1203,6 +1241,10 @@ Cada tabla indica el verbo HTTP, la ruta, el propósito, los parámetros de ruta
 
 **Fleet Management** (8 endpoints)
 
+Documentación publicada: [Vehicles](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/vehicles) y [Drivers](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/drivers).
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-fleet.png" alt="Scalar con los endpoints de Drivers y Vehicles expandidos" width="800">
+
 | Verbo | Endpoint | Descripción | Parámetros | Respuestas |
 | :----- | :---------------------------- | :--------------------------------- | :--------------- | :---------- |
 | POST | `/api/v1/vehicles` | Registra un vehículo; la placa no puede repetirse. | cuerpo JSON | 201, 400, 409 |
@@ -1215,6 +1257,10 @@ Cada tabla indica el verbo HTTP, la ruta, el propósito, los parámetros de ruta
 | PUT | `/api/v1/drivers/{id}` | Actualiza el nombre, el apellido y el teléfono de un conductor y, de forma opcional, lo desactiva o lo vuelve a activar. | `id` (ruta), cuerpo JSON | 200, 400, 404, 409 |
 
 **Operations and Routes** (8 endpoints)
+
+Documentación publicada: [TransportOperations](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/transportoperations) y [DeliveryPoints](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/deliverypoints).
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-operations.png" alt="Scalar con los endpoints de TransportOperations y DeliveryPoints expandidos" width="800">
 
 | Verbo | Endpoint | Descripción | Parámetros | Respuestas |
 | :----- | :---------------------------- | :--------------------------------- | :--------------- | :---------- |
@@ -1229,6 +1275,10 @@ Cada tabla indica el verbo HTTP, la ruta, el propósito, los parámetros de ruta
 
 **IoT Monitoring** (9 endpoints)
 
+Documentación publicada: [IotDevices](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/iotdevices), [SensorReadings](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/sensorreadings) y [Alerts](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/alerts).
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-iot.png" alt="Scalar con los endpoints de Alerts, IotDevices y SensorReadings expandidos" width="800">
+
 | Verbo | Endpoint | Descripción | Parámetros | Respuestas |
 | :----- | :---------------------------- | :--------------------------------- | :--------------- | :---------- |
 | POST | `/api/v1/iot-devices` | Registra un dispositivo IoT con su rango seguro de temperatura y su umbral de impacto; el número de serie no puede repetirse. | cuerpo JSON | 201, 400, 409 |
@@ -1242,6 +1292,10 @@ Cada tabla indica el verbo HTTP, la ruta, el propósito, los parámetros de ruta
 | GET | `/api/v1/alerts/{id}` | Devuelve una alerta por su identificador. | `id` (ruta) | 200, 404 |
 
 **Incident Management** (5 endpoints)
+
+Documentación publicada: [Incidents](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/incidents).
+
+<img src="assets/chapter5/sprint3/web-services-evidence/scalar-incidents.png" alt="Scalar con los endpoints de Incidents expandidos" width="800">
 
 | Verbo | Endpoint | Descripción | Parámetros | Respuestas |
 | :----- | :---------------------------- | :--------------------------------- | :--------------- | :---------- |
@@ -1281,6 +1335,15 @@ Si la contraseña no es correcta, la respuesta es `401 Unauthorized` con el deta
 
 <img src="assets/chapter5/sprint3/scalar-transport-operations.png" alt="Ejecución del endpoint GET transport-operations en Scalar con su respuesta" width="800">
 
+**Commits de la documentación.** El repositorio de los Web Services es https://github.com/1ASI0730-2620-8084-CodeCrafters/bottle-track-web-services. Los commits relacionados con la documentación de este Sprint son los siguientes:
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :--------- | :----- | :-------- | :------------- | :------------------ |
+| bottle-track-web-services | feature/iam-authentication | `6b3e2c2` | `chore(api): replace scalar with swagger ui and use port 5280` | 2026-11-10 |
+| bottle-track-web-services | feature/scalar-api-reference | `67573a7` | `build(api): add the scalar api reference package` | 2026-11-12 |
+| bottle-track-web-services | feature/scalar-api-reference | `5c84891` | `feat(api): replace swagger ui with the scalar api reference` | 2026-11-12 |
+| bottle-track-web-services | feature/scalar-api-reference | `9797e76` | `docs(readme): point to the scalar api reference` | 2026-11-12 |  
+
 <a id="5237-software-deployment-evidence-for-sprint-review"></a>
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review.
@@ -1293,21 +1356,165 @@ Si la contraseña no es correcta, la respuesta es `401 Unauthorized` con el deta
 
 El Landing Page se encuentra en https://1asi0730-2620-8084-codecrafters.netlify.app/, la Web Application en https://frontend-web-aplication.vercel.app y los Web Services en https://bottle-track-web-services-production.up.railway.app, con su documentación en https://bottle-track-web-services-production.up.railway.app/scalar. Las tres direcciones se verificaron en la entrega de AV2.
 
+**Web Services en Railway.** La captura muestra el servicio `bottle-track-web-services` en el entorno `production` de Railway: su estado es **Online** y su despliegue más reciente figura como **Active** con el resultado *Deployment successful*. Railway lo generó a partir de la fusión de la rama `release/2.0.0` en GitHub, en la región US West y con una réplica.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/railway-service.png" alt="Servicio bottle-track-web-services en Railway con el despliegue de la rama release/2.0.0 activo y exitoso" width="800">
+
+**Base de datos en Railway.** El mismo proyecto de Railway, en el entorno `production`, contiene la base de datos **MySQL** con su volumen `mysql-volume` y el servicio `bottle-track-web-services` que se conecta a ella; ambos figuran en estado **Online**. Las credenciales y las variables de entorno no se muestran.
+
+<img src="assets/chapter5/sprint3/web-services-evidence/railway-database.png" alt="Proyecto de Railway con la base de datos MySQL y los Web Services en estado Online" width="800">
+
 <a id="5238-team-collaboration-insights-during-sprint"></a>
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint.
 
-La siguiente tabla resume los commits de cada integrante en el Sprint 3, hasta la entrega de AV2, sin considerar los commits de integración de ramas:
+Los analíticos de GitHub Insights de los cuatro repositorios de la organización se capturaron con el período *Last 3 months*, del 22 de agosto al 21 de noviembre de 2026, y no incluyen los commits de integración de ramas. En bottle-track-web-services, cuyo desarrollo comenzó en el Sprint 3, el período corresponde por completo a este Sprint; en los demás repositorios abarca también los Sprints 1 y 2. Las capturas de bottle-track-web-services, bottle-track-web-application y bottle-track-report corresponden a la rama `main`, y la de bottle-track-website, a la rama `develop`.
+
+La siguiente tabla resume los commits de cada integrante según esas capturas:
 
 | Integrante | bottle-track-web-services | bottle-track-web-application | bottle-track-website | bottle-track-report | Total |
 | :--------- | :---: | :---: | :---: | :---: | :---: |
-| Crispin Valdivia, Angel Gabriel | 36 | 15 | 2 | 17 | 70 |
-| Cumba Rengifo, Leonardo Raul | 15 | 10 | 18 | 18 | 61 |
-| Palacin Lazo, Gerardo Valentin | 18 | 7 | 2 | 22 | 49 |
-| Pezo Castilla, Maria Jose | 16 | 8 | 11 | 14 | 49 |
-| Huapaya Buitron, Ariana Alheli | 0 | 0 | 0 | 0 | 0 |
+| Crispin Valdivia, Angel Gabriel | 36 | 35 | 19 | 77 | 167 |
+| Cumba Rengifo, Leonardo Raul | 15 | 22 | 20 | 44 | 101 |
+| Palacin Lazo, Gerardo Valentin | 18 | 12 | 5 | 35 | 70 |
+| Pezo Castilla, Maria Jose | 16 | 13 | 14 | 26 | 69 |
+| Huapaya Buitron, Ariana Alheli | 0 | 4 | 3 | 1 | 8 |
 
-Los cuatro integrantes que participaron en el Sprint contribuyeron en los cuatro repositorios. En los Web Services y en la Web Application, cada uno implementó los servicios y la integración de su bounded context y colaboró en Fleet Management, que el equipo comparte.
+Los commits de Gerardo Palacin en bottle-track-website se reparten entre sus cuentas GeraldP03 y GerardoPalacin03, con 3 y 2 commits respectivamente.
+
+**Contribuidores de bottle-track-web-services**
+
+<img src="assets/chapter5/sprint3/insights-contributors-bottle-track-web-services.png" alt="GitHub Insights, contribuidores del repositorio bottle-track-web-services" width="800">
+
+**Contribuidores de bottle-track-web-application**
+
+<img src="assets/chapter5/sprint3/insights-contributors-bottle-track-web-application.png" alt="GitHub Insights, contribuidores del repositorio bottle-track-web-application" width="800">
+
+**Contribuidores de bottle-track-website**
+
+<img src="assets/chapter5/sprint3/insights-contributors-bottle-track-website.png" alt="GitHub Insights, contribuidores del repositorio bottle-track-website" width="800">
+
+**Contribuidores de bottle-track-report**
+
+<img src="assets/chapter5/sprint3/insights-contributors-bottle-track-report.png" alt="GitHub Insights, contribuidores del repositorio bottle-track-report" width="800">
+
+La vista *Commits* de GitHub Insights muestra la cantidad de commits por semana de cada repositorio durante el último año. Los picos de octubre y noviembre corresponden a los Sprints 2 y 3; bottle-track-web-services registra commits solo desde el Sprint 3, cuando comenzó su desarrollo.
+
+**Commits por semana de bottle-track-web-services**
+
+<img src="assets/chapter5/sprint3/insights-commits-bottle-track-web-services.png" alt="GitHub Insights, commits por semana del repositorio bottle-track-web-services" width="800">
+
+**Commits por semana de bottle-track-web-application**
+
+<img src="assets/chapter5/sprint3/insights-commits-bottle-track-web-application.png" alt="GitHub Insights, commits por semana del repositorio bottle-track-web-application" width="800">
+
+**Commits por semana de bottle-track-website**
+
+<img src="assets/chapter5/sprint3/insights-commits-bottle-track-website.png" alt="GitHub Insights, commits por semana del repositorio bottle-track-website" width="800">
+
+**Commits por semana de bottle-track-report**
+
+<img src="assets/chapter5/sprint3/insights-commits-bottle-track-report.png" alt="GitHub Insights, commits por semana del repositorio bottle-track-report" width="800">
+
+**bottle-track-web-services.** Angel implementó Identity and Access Management, con el registro de empresas y usuarios, el inicio de sesión con tokens JWT y los roles, además de la configuración base del backend, las pruebas y las migraciones. Leonardo implementó Operations and Routes y el agregado Vehicle de Fleet Management. Gerardo implementó IoT Monitoring, con los dispositivos, las lecturas de los sensores y las alertas, y el controlador REST de vehículos. Maria Jose implementó Incident Management y el agregado Driver de Fleet Management. Ariana no registra commits en este repositorio.
+
+**bottle-track-web-application.** Angel integró la autenticación y el registro de empresas con los Web Services, y conectó Fleet Management con sus endpoints. Leonardo integró Operations and Routes con los Web Services y publicó la versión 1.2.0. Gerardo integró IoT Monitoring y los avisos de funciones próximas. Maria Jose integró Incident Management, con el listado de incidencias, la evidencia y el dashboard de analíticos. Ariana implementó Fleet Management, con el modelo de vehículos y conductores, el store y las vistas de gestión.
+
+**bottle-track-website.** Leonardo agregó la página de contacto, los componentes compartidos de cabecera y pie de página, y la sección de cierre. Angel implementó la base del sitio, con el design system, el cambio de idioma y la página de términos de servicio. Maria Jose agregó los planes de suscripción, las fotografías del equipo, la política de privacidad y los videos About-the-Product y About-the-Team. Gerardo incorporó las capturas de la aplicación en la sección del producto y la visualización del video del equipo. Ariana reemplazó el segmento de conductores por el de puntos de entrega y ajustó la descripción de la sección del producto.
+
+**bottle-track-report.** Angel actualizó el registro de versiones, la carátula y los diagramas de clases, y redactó la planificación y las evidencias de desarrollo del Sprint 3. Leonardo registró las entrevistas de validación, las direcciones de los Web Services publicados y el estado del despliegue, y alineó los diagramas de Operations and Routes. Gerardo reestructuró el informe en capítulos, redactó las conclusiones y las evidencias de ejecución del Sprint 3, y actualizó los diagramas de IoT Monitoring y de base de datos. Maria Jose registró los videos About-the-Product, About-the-Team y de exposición de AV2, la evidencia del despliegue y los diagramas de Fleet Management e Incident Management. Ariana registró en el Student Outcome las acciones de AV1.
+
+<a id="524-sprint-4"></a>
+
+### 5.2.4. Sprint 4
+
+<a id="5241-sprint-planning-4"></a>
+
+#### 5.2.4.1. Sprint Planning 4.
+
+El Sprint 4 completa la integración de la Web Application con los Web Services en los flujos que al cierre del Sprint 3 se mostraban como *Próximamente*, y cierra la evaluación según heurísticas.
+
+| Sprint # | Sprint 4 |
+| :------- | :------- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-13 |
+| Prepared By | Crispin Valdivia, Angel Gabriel |
+| Attendees (to planning meeting) | Crispin Valdivia, Angel Gabriel; Cumba Rengifo, Leonardo Raul; Palacin Lazo, Gerardo Valentin; Pezo Castilla, Maria Jose |
+| Sprint 3 Review Summary | Los Web Services quedaron implementados en los cinco bounded contexts, pero parte de las acciones del supervisor y de la bodega todavía no estaban integradas en la Web Application. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | *Nuestro enfoque está en* que el supervisor complete la operación, el monitoreo y las incidencias, y que la bodega siga su pedido, sobre los Web Services.<br>*Creemos que esto entrega* información trazable al supervisor de flota y certeza sobre sus pedidos al responsable de la bodega.<br>*Esto se confirmará cuando* el supervisor convierta una alerta de carga en una incidencia con un solo clic, la lleve hasta *Cerrada* en máximo 6 clics y la bodega reporte un problema de recepción en menos de 2 minutos. |
+
+Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10, TS14 y TS15 del Sprint 3; sus Story Points ya se contabilizaron en ese Sprint.
+
+<a id="5242-aspect-leaders-and-collaborators"></a>
+
+#### 5.2.4.2. Aspect Leaders and Collaborators.
+
+| Team Member (Last Name, First Name) | GitHub Username | Operations and Routes | IoT Monitoring | Incident Management | Fleet & Platform |
+| :---------------------------------- | :-------------- | :---: | :---: | :---: | :---: |
+| Crispin Valdivia, Angel Gabriel | FaureGalliard | C | C | C | L |
+| Cumba Rengifo, Leonardo Raul | LeonardoC72 | L | C | C | C |
+| Palacin Lazo, Gerardo Valentin | GeraldP03 | C | L | C | C |
+| Pezo Castilla, Maria Jose | MariaJosePezo | C | C | L | C |
+
+<a id="5243-sprint-backlog-4"></a>
+
+#### 5.2.4.3. Sprint Backlog 4.
+
+| Story | Task | Descripción | Horas | Responsable | Estado |
+| :---- | :--- | :---------- | :---: | :---------- | :----- |
+| TS07 | T47 | Asignar recursos, iniciar, registrar entregas, completar y cancelar operaciones | 8 | Cumba Rengifo, Leonardo Raul | To-Review |
+| TS09 | T48 | Revisar y cerrar incidencias | 4 | Pezo Castilla, Maria Jose | To-Review |
+| TS14 | T49 | Monitoreo en vivo, simulación de lecturas, alertas y rango seguro | 8 | Palacin Lazo, Gerardo Valentin | To-Review |
+| TS15 | T50 | Consulta de pedidos de la bodega y reporte de recepción | 6 | Cumba Rengifo, Leonardo Raul | To-Review |
+| TS10 | T51 | Fechas del API expresadas en UTC | 2 | Crispin Valdivia, Angel Gabriel | To-Review |
+| — | T42 | Evaluación según heurísticas | 4 | Crispin Valdivia, Angel Gabriel | To-Review |
+
+<a id="5245-execution-evidence-for-sprint-review"></a>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+Las capturas se tomaron en el entorno local, con la Web Application consumiendo los Web Services y los datos persistidos en MySQL.
+
+**Monitoreo en vivo.** Las operaciones en ruta muestran su última lectura y las alertas pendientes.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+
+**Incidencias.** La incidencia avanza de reportada a en revisión, resuelta y cerrada; el reporte de la bodega aparece en la misma lista.
+
+<img src="assets/chapter5/sprint4/app-incidents.png" alt="Listado de incidencias con sus estados" width="800">
+
+**Rango seguro.** El administrador configura la temperatura segura y el umbral de golpes de cada dispositivo.
+
+<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
+
+**Pedidos de la bodega.** La bodega consulta sus pedidos y reporta un problema de recepción.
+
+<img src="assets/chapter5/sprint4/app-tracking.png" alt="Pedidos de la bodega" width="800">
+
+<img src="assets/chapter5/sprint4/app-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
+
+<a id="5246-services-documentation-evidence-for-sprint-review"></a>
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+
+En el Sprint 4 los Web Services pasan de 41 a 52 endpoints, documentados con OpenAPI y Scalar.
+
+| Método | Ruta (`/api/v1`) | Descripción |
+| :----- | :--------------- | :---------- |
+| POST | `/transport-operations/{id}/vehicle-assignments` | Asigna un vehículo |
+| POST | `/transport-operations/{id}/driver-assignments` | Asigna un conductor |
+| POST | `/transport-operations/{id}/starts` | Inicia la operación |
+| POST | `/transport-operations/{id}/delivery-stops/{stopId}/deliveries` | Registra el resultado de una entrega |
+| POST | `/transport-operations/{id}/delivery-stops/{stopId}/moves` | Reordena una parada |
+| POST | `/transport-operations/{id}/completions` | Completa la operación |
+| POST | `/transport-operations/{id}/cancellations` | Cancela la operación |
+| POST | `/incidents/{id}/reviews` | Inicia la revisión de una incidencia |
+| POST | `/incidents/{id}/closures` | Cierra una incidencia resuelta |
+| POST | `/iot-devices/{id}/safe-ranges` | Configura el rango seguro de un dispositivo |
+| GET | `/delivery-points/{id}/deliveries` | Consulta las entregas de un punto de entrega |
+
+Las transiciones no permitidas de una incidencia responden `409 Conflict`.
 
 <a id="53-validation-interviews"></a>
 
@@ -1341,13 +1548,13 @@ Al finalizar las tareas se formulan las siguientes preguntas:
 
 ### 5.3.2. Registro de Entrevistas.
 
-El registro sigue el mismo formato de la sección 2.2.2. Las entrevistas las realizó Leonardo Cumba el 2026-11-11, de forma virtual, con participantes de las entrevistas de Needfinding, para contrastar su situación actual con la experiencia que ofrece BottleTrack. En este Sprint se entrevistó a un representante del segmento de empresas distribuidoras de bebidas y a dos del segmento de bodegas y minimarkets; el segmento de supervisores o encargados de flota no fue entrevistado. Cada entrevista se grabó en un video independiente publicado en YouTube, por lo que todas inician en el minuto 00:00:00.
+El registro sigue el mismo formato de la sección 2.2.2. Las entrevistas las realizó Leonardo Cumba de forma virtual, las tres primeras el 2026-11-11 con participantes de las entrevistas de Needfinding, para contrastar su situación actual con la experiencia que ofrece BottleTrack. En el Sprint 3 se entrevistó a un representante del segmento de empresas distribuidoras de bebidas y a dos del segmento de bodegas y minimarkets, y en el Sprint 4 Leonardo Cumba sumó un tercer representante de este último segmento; el segmento de supervisores o encargados de flota no fue entrevistado. Cada entrevista se grabó en un video independiente publicado en YouTube, por lo que todas inician en el minuto 00:00:00.
 
 **Segmento Objetivo 1: Empresas distribuidoras de bebidas**
 
-| # | Nombres y Apellidos | Edad | Distrito | Screenshot | URL del video | Inicio | Duración |
-| :- | :------------------ | :--- | :------- | :--------- | :------------ | :----- | :------- |
-| 1 | Luis Angel Tufiño Argüelles | 32 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-luis-tufino.png" alt="Entrevista de validación con Luis Angel Tufiño Argüelles"> | [Ver video en YouTube](https://youtu.be/vnJYp37qBu0) | 00:00:00 | 13:32 |
+| # | Nombres y Apellidos | Edad | Distrito | Screenshot | YouTube | Stream | Inicio | Duración |
+| :- | :------------------ | :--- | :------- | :--------- | :--- | :--- | :----- | :------- |
+| 1 | Luis Angel Tufiño Argüelles | 32 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-luis-tufino.png" alt="Entrevista de validación con Luis Angel Tufiño Argüelles"> | https://youtu.be/vnJYp37qBu0 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQC9yUXuWoRUSKpMfjLdD3B_AeOvKKw-zTBHkJ7hKNipzQo?e=AQkCxJ | 00:00:00 | 13:32 |
 
 *Resumen de entrevista 1:*
 
@@ -1357,10 +1564,11 @@ Destaca la utilidad de BottleTrack para consultar el avance de las entregas, org
 
 **Segmento Objetivo 3: Bodegas y minimarkets**
 
-| # | Nombres y Apellidos | Edad | Distrito | Screenshot | URL del video | Inicio | Duración |
-| :- | :------------------ | :--- | :------- | :--------- | :------------ | :----- | :------- |
-| 1 | Arturo Axel Saravia Huaricancha | 20 años | Los Olivos | <img src="assets/chapter5/validation/validation-arturo-saravia.png" alt="Entrevista de validación con Arturo Axel Saravia Huaricancha"> | [Ver video en YouTube](https://youtu.be/5J2oE865qiQ) | 00:00:00 | 07:59 |
-| 2 | Leo Giovany Yañez Santos | 23 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-leo-yanez.png" alt="Entrevista de validación con Leo Giovany Yañez Santos"> | [Ver video en YouTube](https://youtu.be/8L-3LssywR0) | 00:00:00 | 07:48 |
+| # | Nombres y Apellidos | Edad | Distrito | Screenshot | YouTube | Stream | Inicio | Duración |
+| :- | :------------------ | :--- | :------- | :--------- | :--- | :--- | :----- | :------- |
+| 1 | Arturo Axel Saravia Huaricancha | 20 años | Los Olivos | <img src="assets/chapter5/validation/validation-arturo-saravia.png" alt="Entrevista de validación con Arturo Axel Saravia Huaricancha"> | https://youtu.be/5J2oE865qiQ | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQBQhlyaNeH1TpWe_qFk0XUJAQ4z-tY45OPNsEuGrl7XT84?e=QMn4Yt | 00:00:00 | 07:59 |
+| 2 | Leo Giovany Yañez Santos | 23 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-leo-yanez.png" alt="Entrevista de validación con Leo Giovany Yañez Santos"> | https://youtu.be/8L-3LssywR0 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQCQ_lI4W8X8RZr_zedOGRpUASpY9qL7egQh7wo4TbxStq0?e=SRhDg8 | 00:00:00 | 07:48 |
+| 3 | Alejandro Miguel Quispe Rafael | 20 años | Pueblo Libre | <img src="assets/chapter5/validation/validation-alejandro-quispe.png" alt="Entrevista de validación con Alejandro Miguel Quispe Rafael"> | https://youtu.be/QsUzPMgWado | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQBwtFe2EvUaQ7oMTPH620dxATNhPE8stbSxY2dI3z5i_wA?e=G3xoq1 | 00:00:00 | 08:41 |
 
 *Resumen de entrevista 1:*
 
@@ -1369,6 +1577,10 @@ Arturo, responsable de bodega, coordina sus pedidos mediante WhatsApp y llamadas
 *Resumen de entrevista 2:*
 
 Leo participa en la revisión de existencias, la reposición de productos y la recepción de mercadería. Identifica como dificultades la llegada simultánea de proveedores y las diferencias entre las cantidades solicitadas y las recibidas. Valora consultar las entregas en un solo lugar para coordinar al personal sin descuidar la atención al público, y propone filtros por proveedor y fecha, avisos sobre cambios en las cantidades y claridad en las marcas, presentaciones y unidades de los productos. Su disposición a utilizar BottleTrack depende de su facilidad de uso desde el celular y de la confiabilidad de la información.
+
+*Resumen de entrevista 3:*
+
+Alejandro Miguel Quispe Rafael, encargado de un minimarket, realiza pedidos de bebidas dos o tres veces por semana mediante WhatsApp o directamente con los vendedores. Registra sus pedidos en un cuaderno y revisa las cantidades y el estado de los productos al recibirlos. Entre sus principales dificultades se encuentran los retrasos, las entregas incompletas y la falta de información sobre la hora de llegada, lo que afecta sus ventas y la organización del negocio. Además, gestionar reclamos resulta complicado porque los registros están dispersos entre mensajes, fotografías y comprobantes. Considera que BottleTrack podría ayudarlo a consultar el estado de sus pedidos, recibir avisos sobre las entregas y registrar incidencias con fotografías. Estaría dispuesto a utilizarlo si es sencillo, funciona desde su celular y mantiene información actualizada y confiable.
 
 **Conclusiones de las entrevistas de validación**
 
@@ -1381,7 +1593,7 @@ Las oportunidades de mejora que se desprenden de las entrevistas son:
 - Permitir el registro de reclamos con fotografías y el seguimiento de su atención.
 - Ofrecer reportes por fecha y por ruta, y filtros por proveedor y fecha.
 
-La facilidad de uso desde el celular y la confiabilidad de los datos son los factores que más pesan en la adopción. Estos hallazgos coinciden con las funciones que pasan al siguiente Sprint, en particular el seguimiento de pedidos de la bodega con el reporte de problemas de recepción y el registro del resultado de cada entrega.
+La facilidad de uso desde el celular y la confiabilidad de los datos son los factores que más pesan en la adopción. Estos hallazgos orientaron el Sprint 4, que integró el seguimiento de pedidos de la bodega con el reporte de problemas de recepción y el registro del resultado de cada entrega. Los avisos de retraso, las fotografías en los reclamos de la bodega y los filtros por proveedor y fecha quedan como mejoras pendientes. El segmento de supervisores o encargados de flota no cuenta todavía con una entrevista de validación.
 
 <a id="533-evaluaciones-segun-heuristicas"></a>
 
@@ -1389,7 +1601,38 @@ La facilidad de uso desde el celular y la confiabilidad de los datos son los fac
 
 La evaluación aplica las diez heurísticas de usabilidad de Nielsen sobre el Landing Page y la Web Application, con la escala de severidad del curso: 1, problema cosmético; 2, problema menor; 3, problema mayor; 4, problema muy grave. Cada problema se documenta con su descripción, la heurística que incumple, una captura y la recomendación de solución, y se resume en una tabla con las columnas #, Problema, Severidad y Heurística o principio violado.
 
-La evaluación según heurísticas pasa al Sprint 4 (tarea T42), para aplicarla sobre la versión publicada de la Web Application integrada con los Web Services.
+Se evaluó la Web Application integrada con los Web Services en el entorno local, en escritorio y en celular. El Landing Page no forma parte de esta ronda.
+
+| # | Problema | Severidad | Heurística o principio violado |
+| :-: | :------- | :-------: | :----------------------------- |
+| 1 | La lista de alertas acumula alertas antiguas y empuja las tarjetas de las operaciones fuera de la primera pantalla. | 3 | Diseño estético y minimalista |
+| 2 | En el celular, las tablas de incidencias y operaciones ocultan columnas, entre ellas el estado, sin indicar que se pueden desplazar. | 2 | Reconocimiento antes que recuerdo |
+| 3 | La tarjeta de una operación sin dispositivo IoT informa la falta pero no indica qué hacer. | 2 | Ayuda para reconocer y resolver problemas |
+| 4 | La acción para configurar el rango seguro es solo un ícono sin texto visible. | 1 | Reconocimiento antes que recuerdo |
+
+**Problema 1 (severidad 3).** La lista de alertas acumula alertas antiguas y empuja las tarjetas de las operaciones fuera de la primera pantalla.
+
+*Recomendación:* Mostrar las alertas más recientes y agrupar el resto en un historial.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Evidencia del problema 1" width="800">
+
+**Problema 2 (severidad 2).** En el celular, las tablas de incidencias y operaciones ocultan columnas, entre ellas el estado, sin indicar que se pueden desplazar.
+
+*Recomendación:* Mostrar cada fila como tarjeta en pantallas angostas.
+
+<img src="assets/chapter5/sprint4/app-mobile-incidents.png" alt="Evidencia del problema 2" width="300">
+
+**Problema 3 (severidad 2).** La tarjeta de una operación sin dispositivo IoT informa la falta pero no indica qué hacer.
+
+*Recomendación:* Indicar que el administrador debe asociar un dispositivo al vehículo.
+
+<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Evidencia del problema 3" width="800">
+
+**Problema 4 (severidad 1).** La acción para configurar el rango seguro es solo un ícono sin texto visible.
+
+*Recomendación:* Agregar la etiqueta "Configurar" junto al ícono.
+
+<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Evidencia del problema 4" width="800">
 
 <a id="54-video-about-the-product"></a>
 
@@ -1397,9 +1640,9 @@ La evaluación según heurísticas pasa al Sprint 4 (tarea T42), para aplicarla 
 
 El video About-the-Product presenta BottleTrack a los visitantes del Landing Page: el problema que resuelve, a quién está dirigido y sus funcionalidades principales. Tiene una duración de entre 1 y 3 minutos, se publica en Microsoft Stream y en YouTube y se incrusta en el Landing Page. Se produjo en el Sprint 3 sobre la presentación del producto, con las vistas de la Web Application en funcionamiento.
 
-| Video | Nombre del archivo | Duración | URL |
-| :---- | :----------------- | :------- | :-- |
-| About-the-Product | upc-pre-202620-1asi0730-8084-codecrafters-about-the-product-sprint-3 | 03:53 | [Ver video en YouTube](https://youtu.be/o26x4zDOFbk) |
+| Video | Nombre del archivo | Duración | YouTube | Stream |
+| :---- | :----------------- | :------- | :--- | :--- |
+| About-the-Product | upc-pre-202620-1asi0730-8084-codecrafters-about-the-product-sprint-3 | 03:53 | https://youtu.be/o26x4zDOFbk | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g181_upc_edu_pe/IQA1bzxF9vzSQa2ccxFp5_INAa8GDouRiq3aOsR5nZgPGDE?e=dawtFA |
 
 <img src="assets/chapter5/videos/about-the-product-youtube.png" alt="Video About-the-Product publicado en YouTube" width="800">
 
