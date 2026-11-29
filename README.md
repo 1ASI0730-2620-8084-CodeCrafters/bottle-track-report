@@ -84,6 +84,13 @@
 | 2.19 | 2026-11-11 | Crispin Valdivia, Angel Gabriel | Actualización de los diagramas de clases, de base de datos y C4 con los cinco bounded contexts implementados, documentación de las evidencias del Sprint 3, registro del Student Outcome de AV2 y corrección de las inconsistencias detectadas en la revisión del informe. |
 | 2.20 | 2026-11-12 | Cumba Rengifo, Leonardo Raul | Registro de las entrevistas de validación con distribuidoras y bodegas en la sección 5.3.2 y en el Anexo B. |
 | 2.21 | 2026-11-13 | Crispin Valdivia, Angel Gabriel | Actualización de la documentación de los Web Services a Scalar y a los endpoints de cambio de estado con POST, registro del despliegue en Railway, Vercel y Netlify, de la vista de registro de empresas, de los commits del Sprint 3 hasta AV2, de los diagramas de clases de Fleet Management e Identity and Access Management y del video de exposición de AV2 en el Anexo A. |
+| 2.22 | 2026-11-25 | Palacin Lazo, Gerardo Valentin | Evidencias de los Web Services con capturas de Scalar, errores controlados y Railway, y métricas del Sprint Goal 3. |
+| 2.23 | 2026-11-25 | Pezo Castilla, Maria Jose | Columnas de YouTube y Stream en los videos y métricas del Sprint Goal 1. |
+| 2.24 | 2026-11-26 | Pezo Castilla, Maria Jose | Capturas de GitHub Insights de los cuatro repositorios y descripción de Team Collaboration Insights del Sprint 3. |
+| 2.25 | 2026-11-27 | Palacin Lazo, Gerardo Valentin | Corrección de la redacción de los Sprint Goals. |
+| 2.26 | 2026-11-28 | Crispin Valdivia, Angel Gabriel | Registro del Sprint 4, de la evaluación según heurísticas y actualización de los diagramas de clases. |
+| 2.27 | 2026-11-29 | Cumba Rengifo, Leonardo Raul | Registro de la entrevista de validación con Alejandro Quispe en la sección 5.3.2 y en el Anexo B. |
+| 2.28 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de las conclusiones, las recomendaciones y el Student Outcome para TB2. |
 
 <hr>
 
@@ -215,6 +222,12 @@ La siguiente captura muestra los analíticos de contribución del repositorio de
             - [5.2.3.6. Services Documentation Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5236-services-documentation-evidence-for-sprint-review)
             - [5.2.3.7. Software Deployment Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5237-software-deployment-evidence-for-sprint-review)
             - [5.2.3.8. Team Collaboration Insights during Sprint.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5238-team-collaboration-insights-during-sprint)
+        - [5.2.4. Sprint 4.](report/50-chapter-5-product-implementation-validation-and-deployment.md#524-sprint-4)
+            - [5.2.4.1. Sprint Planning 4.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5241-sprint-planning-4)
+            - [5.2.4.2. Aspect Leaders and Collaborators.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5242-aspect-leaders-and-collaborators)
+            - [5.2.4.3. Sprint Backlog 4.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5243-sprint-backlog-4)
+            - [5.2.4.5. Execution Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5245-execution-evidence-for-sprint-review)
+            - [5.2.4.6. Services Documentation Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5246-services-documentation-evidence-for-sprint-review)
     - [5.3. Validation Interviews.](report/50-chapter-5-product-implementation-validation-and-deployment.md#53-validation-interviews)
         - [5.3.1. Diseño de Entrevistas.](report/50-chapter-5-product-implementation-validation-and-deployment.md#531-diseno-de-entrevistas)
         - [5.3.2. Registro de Entrevistas.](report/50-chapter-5-product-implementation-validation-and-deployment.md#532-registro-de-entrevistas)
