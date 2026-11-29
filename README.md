@@ -91,6 +91,7 @@
 | 2.26 | 2026-11-28 | Crispin Valdivia, Angel Gabriel | Registro del Sprint 4, de la evaluación según heurísticas y actualización de los diagramas de clases. |
 | 2.27 | 2026-11-29 | Cumba Rengifo, Leonardo Raul | Registro de la entrevista de validación con Alejandro Quispe en la sección 5.3.2 y en el Anexo B. |
 | 2.28 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de las conclusiones, las recomendaciones y el Student Outcome para TB2. |
+| 2.29 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de la URL de los Web Services publicados en el capítulo V y en el Anexo D. |
 
 <hr>
 
