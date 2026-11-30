@@ -1470,6 +1470,65 @@ Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10
 | TS10 | T51 | Fechas del API expresadas en UTC | 2 | Crispin Valdivia, Angel Gabriel | To-Review |
 | — | T42 | Evaluación según heurísticas | 4 | Crispin Valdivia, Angel Gabriel | To-Review |
 
+<a id="5244-development-evidence-for-sprint-review"></a>
+
+#### 5.2.4.4. Development Evidence for Sprint Review.
+
+La siguiente tabla registra los commits integrados en `develop` durante el Sprint 4, desde el 2026-11-14, sin considerar los commits de integración de ramas. Los commits del repositorio del informe se resumen en la sección 5.2.4.8.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--------- | :----- | :-------- | :------------- | :------------------ | :------------------ |
+| bottle-track-web-services | release/2.1.0 | `b172c4f` | `docs(release): document version 2.1.0` | — | 2026-11-28 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `7f54c8d` | `feat(operations): expose the delivery point deliveries endpoint` | — | 2026-11-27 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `23907ab` | `feat(operations): add the delivery resource and assembler` | — | 2026-11-27 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `bb845ec` | `feat(operations): add the deliveries by delivery point query` | — | 2026-11-27 |
+| bottle-track-web-services | fix/utc-date-serialization | `1c64e71` | `fix(shared): serialize api dates as utc` | — | 2026-11-27 |
+| bottle-track-web-services | fix/utc-date-serialization | `2825855` | `fix(shared): add a utc date time converter` | — | 2026-11-27 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `7e6ffc9` | `feat(operations): list transport operations by delivery point` | — | 2026-11-27 |
+| bottle-track-web-services | feature/iot-safe-range-test | `c720c4f` | `test(monitoring): cover the safe range rule` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `1604db1` | `feat(monitoring): expose the safe ranges endpoint` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `f0fada4` | `test(incidents): cover the incident lifecycle transitions` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `395e141` | `feat(monitoring): handle the safe range configuration` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `39dad72` | `feat(incidents): expose the reviews and closures endpoints` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `cd0be9b` | `feat(incidents): handle reviews and closures in the command service` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `915b8a6` | `feat(monitoring): add the safe range command and resource` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `5d50db5` | `feat(incidents): add the review and closure commands` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `76746d6` | `feat(monitoring): add the safe range rule to the iot device` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `3675d68` | `feat(incidents): return the transition result from the incident aggregate` | — | 2026-11-25 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `d26bdee` | `feat(operations): expose the lifecycle endpoints` | — | 2026-11-21 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `6f72645` | `feat(operations): handle lifecycle commands with fleet reservations` | — | 2026-11-21 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `8e9a2bf` | `feat(operations): add localized errors for lifecycle actions` | — | 2026-11-20 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `d884301` | `feat(operations): add the transport operation lifecycle commands` | — | 2026-11-20 |
+| bottle-track-web-services | feature/operations-lifecycle-rules | `de94ecb` | `test(operations): cover the transport operation lifecycle` | — | 2026-11-20 |
+| bottle-track-web-services | feature/fleet-context-acl | `626371a` | `feat(operations): add the outbound fleet service for operations` | — | 2026-11-19 |
+| bottle-track-web-services | feature/operations-lifecycle-rules | `0a814f8` | `feat(operations): add lifecycle rules to transport operations` | — | 2026-11-19 |
+| bottle-track-web-services | feature/fleet-context-acl | `3c7d634` | `feat(fleet): reserve and release vehicles and drivers through the facade` | — | 2026-11-19 |
+| bottle-track-web-services | feature/operations-lifecycle-rules | `e5e74a5` | `feat(operations): let delivery stops record their result` | — | 2026-11-19 |
+| bottle-track-web-services | feature/fleet-context-acl | `089d4cb` | `feat(fleet): add the fleet context facade contract` | — | 2026-11-19 |
+| bottle-track-web-application | release/1.3.1 | `073acbc` | `chore(release): bump version to 1.3.1` | — | 2026-11-29 |
+| bottle-track-web-application | fix/sign-in-error-and-api-url | `bb38f95` | `chore(env): point production to the new web services url` | — | 2026-11-29 |
+| bottle-track-web-application | fix/sign-in-error-and-api-url | `cd6e974` | `fix(iam): report invalid credentials on a rejected sign in` | — | 2026-11-29 |
+| bottle-track-web-application | release/1.3.0 | `593c7d5` | `chore(release): bump version to 1.3.0` | — | 2026-11-28 |
+| bottle-track-web-application | chore/remove-coming-soon | `8ed7a65` | `chore(i18n): remove the coming soon messages` | — | 2026-11-27 |
+| bottle-track-web-application | chore/remove-coming-soon | `197c9d6` | `chore(shared): remove the coming soon helper` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `9b7ac9b` | `feat(operations): enable order tracking for delivery points` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `d9272f6` | `feat(operations): load delivery orders and report reception problems` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `a12e2ed` | `refactor(operations): simplify the order and incident assemblers` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `fbf2636` | `feat(operations): request the deliveries of a delivery point` | — | 2026-11-27 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `8adb1ff` | `feat(monitoring): report incidents from alerts` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `9fec42d` | `feat(monitoring): configure the device safe range` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `b5ce0b8` | `feat(monitoring): simulate sensor readings and raise alerts` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `f36fd2b` | `feat(monitoring): load the live dashboard from the web services` | — | 2026-11-25 |
+| bottle-track-web-application | feature/incident-review-integration | `f7e3921` | `feat(incidents): drop the coming soon notice from the incident list` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `2bab6bc` | `feat(monitoring): map the web services readings and alerts` | — | 2026-11-25 |
+| bottle-track-web-application | feature/incident-review-integration | `1ab6538` | `feat(incidents): send every status transition to the web services` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `045b9eb` | `feat(monitoring): add the monitoring requests to the api` | — | 2026-11-25 |
+| bottle-track-web-application | feature/incident-review-integration | `6ff3a7f` | `feat(incidents): add the review and closure requests` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-alert-acknowledgments | `a473638` | `feat(monitoring): acknowledge alerts through the web services` | — | 2026-11-24 |
+| bottle-track-web-application | feature/operations-coming-soon-removal | `56eb83b` | `feat(operations): drop the coming soon notice from operation views` | — | 2026-11-23 |
+| bottle-track-web-application | feature/operations-lifecycle-integration | `32d1fed` | `feat(operations): send lifecycle actions from the store` | — | 2026-11-22 |
+| bottle-track-web-application | feature/operations-lifecycle-integration | `1c76e07` | `feat(operations): add lifecycle requests to the operations api` | — | 2026-11-22 |
+
 <a id="5245-execution-evidence-for-sprint-review"></a>
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
