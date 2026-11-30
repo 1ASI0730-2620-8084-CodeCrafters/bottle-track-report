@@ -1533,25 +1533,29 @@ La siguiente tabla registra los commits integrados en `develop` durante el Sprin
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
-Las capturas se tomaron en el entorno local, con la Web Application consumiendo los Web Services y los datos persistidos en MySQL.
+Las capturas corresponden a la Web Application publicada en Vercel, que consume los Web Services publicados en Railway con datos de prueba.
 
 **Monitoreo en vivo.** Las operaciones en ruta muestran su última lectura y las alertas pendientes.
 
-<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+<img src="assets/chapter5/sprint4/published-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+
+**Operaciones.** El supervisor ve las operaciones con su estado y sus entregas.
+
+<img src="assets/chapter5/sprint4/published-operations.png" alt="Listado de operaciones publicado" width="800">
 
 **Incidencias.** La incidencia avanza de reportada a en revisión, resuelta y cerrada; el reporte de la bodega aparece en la misma lista.
 
-<img src="assets/chapter5/sprint4/app-incidents.png" alt="Listado de incidencias con sus estados" width="800">
+<img src="assets/chapter5/sprint4/published-incidents.png" alt="Listado de incidencias con sus estados" width="800">
 
 **Rango seguro.** El administrador configura la temperatura segura y el umbral de golpes de cada dispositivo.
 
-<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
+<img src="assets/chapter5/sprint4/published-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
 
 **Pedidos de la bodega.** La bodega consulta sus pedidos y reporta un problema de recepción.
 
-<img src="assets/chapter5/sprint4/app-tracking.png" alt="Pedidos de la bodega" width="800">
+<img src="assets/chapter5/sprint4/published-tracking.png" alt="Pedidos de la bodega" width="800">
 
-<img src="assets/chapter5/sprint4/app-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
+<img src="assets/chapter5/sprint4/published-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
 
 <a id="5246-services-documentation-evidence-for-sprint-review"></a>
 
