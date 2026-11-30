@@ -1591,6 +1591,38 @@ La documentación publicada se encuentra en https://bottle-track-web-services-pr
 
 <img src="assets/chapter5/sprint4/scalar-request.png" alt="Inicio de sesión ejecutado desde Scalar con respuesta 200" width="800">
 
+<a id="5247-software-deployment-evidence-for-sprint-review"></a>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+En el Sprint 4 se publicaron las versiones 2.1.0 de los Web Services y 1.3.1 de la Frontend Web Application. Los Web Services y su base de datos se trasladaron a un nuevo proyecto de Railway, porque se agotaron los créditos de la cuenta anterior.
+
+**Web Services en Railway**
+
+1. Se creó un proyecto con dos servicios: una base de datos MySQL y el servicio `bottle-track-web-services`, construido desde la rama `main` con el `Dockerfile` del repositorio.
+
+<img src="assets/chapter5/sprint4/railway-project.png" alt="Proyecto de Railway con MySQL y los Web Services en línea" width="800">
+
+2. Se registraron las variables de entorno de la conexión a la base de datos, el origen permitido por CORS y la clave de firma de los tokens, sin guardar ningún secreto en el repositorio.
+
+<img src="assets/chapter5/sprint4/railway-variables.png" alt="Variables de entorno de los Web Services con sus valores ocultos" width="800">
+
+3. Se generó el dominio público en el puerto 8080. Al iniciar, las migraciones de Entity Framework Core crearon las tablas y se cargaron datos de prueba a través del API.
+
+<img src="assets/chapter5/sprint4/railway-deployment.png" alt="Despliegue activo de la versión 2.1.0 en Railway" width="800">
+
+**Frontend Web Application en Vercel**
+
+4. La variable `VITE_API_BASE_URL` de `.env.production` se actualizó con el nuevo dominio y se publicó la versión 1.3.1 al integrar la release en `main`.
+
+<img src="assets/chapter5/sprint4/vercel-deployment.png" alt="Despliegue de producción de la versión 1.3.1 en Vercel" width="800">
+
+| Producto | URL |
+| :------- | :-- |
+| Frontend Web Application | https://frontend-web-aplication.vercel.app |
+| Web Services | https://bottle-track-web-services-production-b406cbc0.up.railway.app |
+| Documentación (Scalar) | https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar |
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
