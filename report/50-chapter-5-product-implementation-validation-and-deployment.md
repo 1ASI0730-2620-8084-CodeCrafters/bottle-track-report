@@ -1623,6 +1623,45 @@ En el Sprint 4 se publicaron las versiones 2.1.0 de los Web Services y 1.3.1 de 
 | Web Services | https://bottle-track-web-services-production-b406cbc0.up.railway.app |
 | Documentación (Scalar) | https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar |
 
+<a id="5248-team-collaboration-insights-during-sprint"></a>
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint.
+
+La siguiente tabla resume los commits registrados en `develop` a nombre de cada integrante durante el Sprint 4, desde el 2026-11-14, sin considerar los commits de integración de ramas:
+
+| Integrante | bottle-track-web-services | bottle-track-web-application | bottle-track-website | bottle-track-report | Total |
+| :--------- | :---: | :---: | :---: | :---: | :---: |
+| Crispin Valdivia, Angel Gabriel | 6 | 5 | 0 | 14 | 25 |
+| Cumba Rengifo, Leonardo Raul | 11 | 8 | 0 | 11 | 30 |
+| Palacin Lazo, Gerardo Valentin | 5 | 6 | 0 | 14 | 25 |
+| Pezo Castilla, Maria Jose | 5 | 4 | 0 | 19 | 28 |
+
+Las siguientes capturas corresponden a los analíticos de GitHub. La vista *Contributors* cubre los últimos tres meses, excluye los commits de integración y considera la rama principal de cada repositorio, por lo que sus totales acumulan Sprints anteriores. La vista *Commits* muestra la actividad semanal del último año.
+
+**bottle-track-web-services.** En el Sprint 4 se agregaron el ciclo de vida de las operaciones, la revisión y el cierre de incidencias, el rango seguro de los dispositivos, la consulta de entregas por punto de entrega y la serialización de fechas en UTC.
+
+<img src="assets/chapter5/sprint4/insights-contributors-web-services.png" alt="Contributors de bottle-track-web-services" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-web-services.png" alt="Commits semanales de bottle-track-web-services" width="800">
+
+**bottle-track-web-application.** En el Sprint 4 se integraron con los Web Services las operaciones, el monitoreo, las incidencias y los pedidos de la bodega, y se retiraron los avisos *Próximamente*.
+
+<img src="assets/chapter5/sprint4/insights-contributors-web-application.png" alt="Contributors de bottle-track-web-application" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-web-application.png" alt="Commits semanales de bottle-track-web-application" width="800">
+
+**bottle-track-report.** En el Sprint 4 se registraron las correcciones de la revisión del docente, las evidencias, la entrevista de validación adicional, la evaluación según heurísticas y las conclusiones.
+
+<img src="assets/chapter5/sprint4/insights-contributors-report.png" alt="Contributors de bottle-track-report" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-report.png" alt="Commits semanales de bottle-track-report" width="800">
+
+**bottle-track-website.** El Landing Page no tuvo cambios en el Sprint 4; su última versión publicada es la 1.2.1.
+
+<img src="assets/chapter5/sprint4/insights-contributors-website.png" alt="Contributors de bottle-track-website" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-website.png" alt="Commits semanales de bottle-track-website" width="800">
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
