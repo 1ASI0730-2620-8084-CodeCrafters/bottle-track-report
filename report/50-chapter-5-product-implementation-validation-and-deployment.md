@@ -1470,29 +1470,92 @@ Las historias comprometidas son las integraciones pendientes de TS07, TS09, TS10
 | TS10 | T51 | Fechas del API expresadas en UTC | 2 | Crispin Valdivia, Angel Gabriel | To-Review |
 | — | T42 | Evaluación según heurísticas | 4 | Crispin Valdivia, Angel Gabriel | To-Review |
 
+<a id="5244-development-evidence-for-sprint-review"></a>
+
+#### 5.2.4.4. Development Evidence for Sprint Review.
+
+La siguiente tabla registra los commits integrados en `develop` durante el Sprint 4, desde el 2026-11-14, sin considerar los commits de integración de ramas. Los commits del repositorio del informe se resumen en la sección 5.2.4.8.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--------- | :----- | :-------- | :------------- | :------------------ | :------------------ |
+| bottle-track-web-services | release/2.1.0 | `b172c4f` | `docs(release): document version 2.1.0` | — | 2026-11-28 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `7f54c8d` | `feat(operations): expose the delivery point deliveries endpoint` | — | 2026-11-27 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `23907ab` | `feat(operations): add the delivery resource and assembler` | — | 2026-11-27 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `bb845ec` | `feat(operations): add the deliveries by delivery point query` | — | 2026-11-27 |
+| bottle-track-web-services | fix/utc-date-serialization | `1c64e71` | `fix(shared): serialize api dates as utc` | — | 2026-11-27 |
+| bottle-track-web-services | fix/utc-date-serialization | `2825855` | `fix(shared): add a utc date time converter` | — | 2026-11-27 |
+| bottle-track-web-services | feature/delivery-point-deliveries | `7e6ffc9` | `feat(operations): list transport operations by delivery point` | — | 2026-11-27 |
+| bottle-track-web-services | feature/iot-safe-range-test | `c720c4f` | `test(monitoring): cover the safe range rule` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `1604db1` | `feat(monitoring): expose the safe ranges endpoint` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `f0fada4` | `test(incidents): cover the incident lifecycle transitions` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `395e141` | `feat(monitoring): handle the safe range configuration` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `39dad72` | `feat(incidents): expose the reviews and closures endpoints` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `cd0be9b` | `feat(incidents): handle reviews and closures in the command service` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `915b8a6` | `feat(monitoring): add the safe range command and resource` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `5d50db5` | `feat(incidents): add the review and closure commands` | — | 2026-11-25 |
+| bottle-track-web-services | feature/iot-safe-range | `76746d6` | `feat(monitoring): add the safe range rule to the iot device` | — | 2026-11-25 |
+| bottle-track-web-services | feature/incident-review-and-closure | `3675d68` | `feat(incidents): return the transition result from the incident aggregate` | — | 2026-11-25 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `d26bdee` | `feat(operations): expose the lifecycle endpoints` | — | 2026-11-21 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `6f72645` | `feat(operations): handle lifecycle commands with fleet reservations` | — | 2026-11-21 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `8e9a2bf` | `feat(operations): add localized errors for lifecycle actions` | — | 2026-11-20 |
+| bottle-track-web-services | feature/operations-lifecycle-endpoints | `d884301` | `feat(operations): add the transport operation lifecycle commands` | — | 2026-11-20 |
+| bottle-track-web-services | feature/operations-lifecycle-rules | `de94ecb` | `test(operations): cover the transport operation lifecycle` | — | 2026-11-20 |
+| bottle-track-web-services | feature/fleet-context-acl | `626371a` | `feat(operations): add the outbound fleet service for operations` | — | 2026-11-19 |
+| bottle-track-web-services | feature/operations-lifecycle-rules | `0a814f8` | `feat(operations): add lifecycle rules to transport operations` | — | 2026-11-19 |
+| bottle-track-web-services | feature/fleet-context-acl | `3c7d634` | `feat(fleet): reserve and release vehicles and drivers through the facade` | — | 2026-11-19 |
+| bottle-track-web-services | feature/operations-lifecycle-rules | `e5e74a5` | `feat(operations): let delivery stops record their result` | — | 2026-11-19 |
+| bottle-track-web-services | feature/fleet-context-acl | `089d4cb` | `feat(fleet): add the fleet context facade contract` | — | 2026-11-19 |
+| bottle-track-web-application | release/1.3.1 | `073acbc` | `chore(release): bump version to 1.3.1` | — | 2026-11-29 |
+| bottle-track-web-application | fix/sign-in-error-and-api-url | `bb38f95` | `chore(env): point production to the new web services url` | — | 2026-11-29 |
+| bottle-track-web-application | fix/sign-in-error-and-api-url | `cd6e974` | `fix(iam): report invalid credentials on a rejected sign in` | — | 2026-11-29 |
+| bottle-track-web-application | release/1.3.0 | `593c7d5` | `chore(release): bump version to 1.3.0` | — | 2026-11-28 |
+| bottle-track-web-application | chore/remove-coming-soon | `8ed7a65` | `chore(i18n): remove the coming soon messages` | — | 2026-11-27 |
+| bottle-track-web-application | chore/remove-coming-soon | `197c9d6` | `chore(shared): remove the coming soon helper` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `9b7ac9b` | `feat(operations): enable order tracking for delivery points` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `d9272f6` | `feat(operations): load delivery orders and report reception problems` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `a12e2ed` | `refactor(operations): simplify the order and incident assemblers` | — | 2026-11-27 |
+| bottle-track-web-application | feature/delivery-order-tracking | `fbf2636` | `feat(operations): request the deliveries of a delivery point` | — | 2026-11-27 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `8adb1ff` | `feat(monitoring): report incidents from alerts` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `9fec42d` | `feat(monitoring): configure the device safe range` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `b5ce0b8` | `feat(monitoring): simulate sensor readings and raise alerts` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `f36fd2b` | `feat(monitoring): load the live dashboard from the web services` | — | 2026-11-25 |
+| bottle-track-web-application | feature/incident-review-integration | `f7e3921` | `feat(incidents): drop the coming soon notice from the incident list` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `2bab6bc` | `feat(monitoring): map the web services readings and alerts` | — | 2026-11-25 |
+| bottle-track-web-application | feature/incident-review-integration | `1ab6538` | `feat(incidents): send every status transition to the web services` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-live-dashboard | `045b9eb` | `feat(monitoring): add the monitoring requests to the api` | — | 2026-11-25 |
+| bottle-track-web-application | feature/incident-review-integration | `6ff3a7f` | `feat(incidents): add the review and closure requests` | — | 2026-11-25 |
+| bottle-track-web-application | feature/monitoring-alert-acknowledgments | `a473638` | `feat(monitoring): acknowledge alerts through the web services` | — | 2026-11-24 |
+| bottle-track-web-application | feature/operations-coming-soon-removal | `56eb83b` | `feat(operations): drop the coming soon notice from operation views` | — | 2026-11-23 |
+| bottle-track-web-application | feature/operations-lifecycle-integration | `32d1fed` | `feat(operations): send lifecycle actions from the store` | — | 2026-11-22 |
+| bottle-track-web-application | feature/operations-lifecycle-integration | `1c76e07` | `feat(operations): add lifecycle requests to the operations api` | — | 2026-11-22 |
+
 <a id="5245-execution-evidence-for-sprint-review"></a>
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
-Las capturas se tomaron en el entorno local, con la Web Application consumiendo los Web Services y los datos persistidos en MySQL.
+Las capturas corresponden a la Web Application publicada en Vercel, que consume los Web Services publicados en Railway con datos de prueba.
 
 **Monitoreo en vivo.** Las operaciones en ruta muestran su última lectura y las alertas pendientes.
 
-<img src="assets/chapter5/sprint4/app-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+<img src="assets/chapter5/sprint4/published-monitoring.png" alt="Monitoreo en vivo con alertas pendientes" width="800">
+
+**Operaciones.** El supervisor ve las operaciones con su estado y sus entregas.
+
+<img src="assets/chapter5/sprint4/published-operations.png" alt="Listado de operaciones publicado" width="800">
 
 **Incidencias.** La incidencia avanza de reportada a en revisión, resuelta y cerrada; el reporte de la bodega aparece en la misma lista.
 
-<img src="assets/chapter5/sprint4/app-incidents.png" alt="Listado de incidencias con sus estados" width="800">
+<img src="assets/chapter5/sprint4/published-incidents.png" alt="Listado de incidencias con sus estados" width="800">
 
 **Rango seguro.** El administrador configura la temperatura segura y el umbral de golpes de cada dispositivo.
 
-<img src="assets/chapter5/sprint4/app-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
+<img src="assets/chapter5/sprint4/published-safe-range.png" alt="Configuración del rango seguro de un dispositivo" width="800">
 
 **Pedidos de la bodega.** La bodega consulta sus pedidos y reporta un problema de recepción.
 
-<img src="assets/chapter5/sprint4/app-tracking.png" alt="Pedidos de la bodega" width="800">
+<img src="assets/chapter5/sprint4/published-tracking.png" alt="Pedidos de la bodega" width="800">
 
-<img src="assets/chapter5/sprint4/app-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
+<img src="assets/chapter5/sprint4/published-reception-problem.png" alt="Reporte de un problema de recepción" width="800">
 
 <a id="5246-services-documentation-evidence-for-sprint-review"></a>
 
@@ -1515,6 +1578,89 @@ En el Sprint 4 los Web Services pasan de 41 a 52 endpoints, documentados con Ope
 | GET | `/delivery-points/{id}/deliveries` | Consulta las entregas de un punto de entrega |
 
 Las transiciones no permitidas de una incidencia responden `409 Conflict`.
+
+La documentación publicada se encuentra en https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar.
+
+<img src="assets/chapter5/sprint4/scalar-overview.png" alt="Portada de la documentación en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-sprint4-incidents.png" alt="Endpoints de incidencias en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-sprint4-iot.png" alt="Endpoint del rango seguro en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-sprint4-deliveries.png" alt="Endpoint de entregas por punto de entrega en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-request.png" alt="Inicio de sesión ejecutado desde Scalar con respuesta 200" width="800">
+
+<a id="5247-software-deployment-evidence-for-sprint-review"></a>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+En el Sprint 4 se publicaron las versiones 2.1.0 de los Web Services y 1.3.1 de la Frontend Web Application. Los Web Services y su base de datos se trasladaron a un nuevo proyecto de Railway, porque se agotaron los créditos de la cuenta anterior.
+
+**Web Services en Railway**
+
+1. Se creó un proyecto con dos servicios: una base de datos MySQL y el servicio `bottle-track-web-services`, construido desde la rama `main` con el `Dockerfile` del repositorio.
+
+<img src="assets/chapter5/sprint4/railway-project.png" alt="Proyecto de Railway con MySQL y los Web Services en línea" width="800">
+
+2. Se registraron las variables de entorno de la conexión a la base de datos, el origen permitido por CORS y la clave de firma de los tokens, sin guardar ningún secreto en el repositorio.
+
+<img src="assets/chapter5/sprint4/railway-variables.png" alt="Variables de entorno de los Web Services con sus valores ocultos" width="800">
+
+3. Se generó el dominio público en el puerto 8080. Al iniciar, las migraciones de Entity Framework Core crearon las tablas y se cargaron datos de prueba a través del API.
+
+<img src="assets/chapter5/sprint4/railway-deployment.png" alt="Despliegue activo de la versión 2.1.0 en Railway" width="800">
+
+**Frontend Web Application en Vercel**
+
+4. La variable `VITE_API_BASE_URL` de `.env.production` se actualizó con el nuevo dominio y se publicó la versión 1.3.1 al integrar la release en `main`.
+
+<img src="assets/chapter5/sprint4/vercel-deployment.png" alt="Despliegue de producción de la versión 1.3.1 en Vercel" width="800">
+
+| Producto | URL |
+| :------- | :-- |
+| Frontend Web Application | https://frontend-web-aplication.vercel.app |
+| Web Services | https://bottle-track-web-services-production-b406cbc0.up.railway.app |
+| Documentación (Scalar) | https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar |
+
+<a id="5248-team-collaboration-insights-during-sprint"></a>
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint.
+
+La siguiente tabla resume los commits registrados en `develop` a nombre de cada integrante durante el Sprint 4, desde el 2026-11-14, sin considerar los commits de integración de ramas:
+
+| Integrante | bottle-track-web-services | bottle-track-web-application | bottle-track-website | bottle-track-report | Total |
+| :--------- | :---: | :---: | :---: | :---: | :---: |
+| Crispin Valdivia, Angel Gabriel | 6 | 5 | 0 | 14 | 25 |
+| Cumba Rengifo, Leonardo Raul | 11 | 8 | 0 | 11 | 30 |
+| Palacin Lazo, Gerardo Valentin | 5 | 6 | 0 | 14 | 25 |
+| Pezo Castilla, Maria Jose | 5 | 4 | 0 | 19 | 28 |
+
+Las siguientes capturas corresponden a los analíticos de GitHub. La vista *Contributors* cubre los últimos tres meses, excluye los commits de integración y considera la rama principal de cada repositorio, por lo que sus totales acumulan Sprints anteriores. La vista *Commits* muestra la actividad semanal del último año.
+
+**bottle-track-web-services.** En el Sprint 4 se agregaron el ciclo de vida de las operaciones, la revisión y el cierre de incidencias, el rango seguro de los dispositivos, la consulta de entregas por punto de entrega y la serialización de fechas en UTC.
+
+<img src="assets/chapter5/sprint4/insights-contributors-web-services.png" alt="Contributors de bottle-track-web-services" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-web-services.png" alt="Commits semanales de bottle-track-web-services" width="800">
+
+**bottle-track-web-application.** En el Sprint 4 se integraron con los Web Services las operaciones, el monitoreo, las incidencias y los pedidos de la bodega, y se retiraron los avisos *Próximamente*.
+
+<img src="assets/chapter5/sprint4/insights-contributors-web-application.png" alt="Contributors de bottle-track-web-application" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-web-application.png" alt="Commits semanales de bottle-track-web-application" width="800">
+
+**bottle-track-report.** En el Sprint 4 se registraron las correcciones de la revisión del docente, las evidencias, la entrevista de validación adicional, la evaluación según heurísticas y las conclusiones.
+
+<img src="assets/chapter5/sprint4/insights-contributors-report.png" alt="Contributors de bottle-track-report" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-report.png" alt="Commits semanales de bottle-track-report" width="800">
+
+**bottle-track-website.** El Landing Page no tuvo cambios en el Sprint 4; su última versión publicada es la 1.2.1.
+
+<img src="assets/chapter5/sprint4/insights-contributors-website.png" alt="Contributors de bottle-track-website" width="800">
+
+<img src="assets/chapter5/sprint4/insights-commits-website.png" alt="Commits semanales de bottle-track-website" width="800">
 
 <a id="53-validation-interviews"></a>
 
