@@ -1579,6 +1579,18 @@ En el Sprint 4 los Web Services pasan de 41 a 52 endpoints, documentados con Ope
 
 Las transiciones no permitidas de una incidencia responden `409 Conflict`.
 
+La documentación publicada se encuentra en https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar.
+
+<img src="assets/chapter5/sprint4/scalar-overview.png" alt="Portada de la documentación en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-sprint4-incidents.png" alt="Endpoints de incidencias en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-sprint4-iot.png" alt="Endpoint del rango seguro en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-sprint4-deliveries.png" alt="Endpoint de entregas por punto de entrega en Scalar" width="800">
+
+<img src="assets/chapter5/sprint4/scalar-request.png" alt="Inicio de sesión ejecutado desde Scalar con respuesta 200" width="800">
+
 <a id="53-validation-interviews"></a>
 
 ## 5.3. Validation Interviews.
