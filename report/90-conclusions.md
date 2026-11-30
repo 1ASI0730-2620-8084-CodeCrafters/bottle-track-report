@@ -22,7 +22,7 @@
 
 6. Las entrevistas de validación, con un representante de las distribuidoras y tres de las bodegas y minimarkets, confirmaron el valor de centralizar el seguimiento de las entregas y señalaron qué priorizar: estados y cantidades claros, avisos de retrasos, reclamos con fotografías y el uso desde el celular. El segmento de supervisores de flota no fue validado, por lo que los flujos de monitoreo e incidencias carecen todavía de evidencia de usuario.
 
-7. El Sprint 4 completó la integración pendiente: el ciclo de vida de las operaciones, la revisión y el cierre de las incidencias, el monitoreo con sus alertas y el rango seguro, y el seguimiento de pedidos de la bodega consumen los Web Services, que pasan de 41 a 52 endpoints. Con ello los flujos de los tres roles se completan en el entorno local sin el aviso Próximamente.
+7. El Sprint 4 completó la integración pendiente: el ciclo de vida de las operaciones, la revisión y el cierre de las incidencias, el monitoreo con sus alertas y el rango seguro, y el seguimiento de pedidos de la bodega consumen los Web Services, que pasan de 41 a 52 endpoints. Con ello los flujos de los tres roles se completan sin el aviso Próximamente, sobre los productos publicados en Vercel y Railway.
 
 8. La evaluación según heurísticas mostró que una funcionalidad completa no basta: la acumulación de alertas, las tablas recortadas en el celular y las acciones sin texto visible afectan el uso diario y definen las siguientes mejoras de la interfaz.
 

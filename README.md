@@ -92,6 +92,7 @@
 | 2.27 | 2026-11-29 | Cumba Rengifo, Leonardo Raul | Registro de la entrevista de validación con Alejandro Quispe en la sección 5.3.2 y en el Anexo B. |
 | 2.28 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de las conclusiones, las recomendaciones y el Student Outcome para TB2. |
 | 2.29 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de la URL de los Web Services publicados en el capítulo V y en el Anexo D. |
+| 2.30 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Evidencias de desarrollo, ejecución, documentación, despliegue y colaboración del Sprint 4 sobre los productos publicados. |
 
 <hr>
 
@@ -227,8 +228,11 @@ La siguiente captura muestra los analíticos de contribución del repositorio de
             - [5.2.4.1. Sprint Planning 4.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5241-sprint-planning-4)
             - [5.2.4.2. Aspect Leaders and Collaborators.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5242-aspect-leaders-and-collaborators)
             - [5.2.4.3. Sprint Backlog 4.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5243-sprint-backlog-4)
+            - [5.2.4.4. Development Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5244-development-evidence-for-sprint-review)
             - [5.2.4.5. Execution Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5245-execution-evidence-for-sprint-review)
             - [5.2.4.6. Services Documentation Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5246-services-documentation-evidence-for-sprint-review)
+            - [5.2.4.7. Software Deployment Evidence for Sprint Review.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5247-software-deployment-evidence-for-sprint-review)
+            - [5.2.4.8. Team Collaboration Insights during Sprint.](report/50-chapter-5-product-implementation-validation-and-deployment.md#5248-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews.](report/50-chapter-5-product-implementation-validation-and-deployment.md#53-validation-interviews)
         - [5.3.1. Diseño de Entrevistas.](report/50-chapter-5-product-implementation-validation-and-deployment.md#531-diseno-de-entrevistas)
         - [5.3.2. Registro de Entrevistas.](report/50-chapter-5-product-implementation-validation-and-deployment.md#532-registro-de-entrevistas)
