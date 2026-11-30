@@ -93,6 +93,7 @@
 | 2.28 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de las conclusiones, las recomendaciones y el Student Outcome para TB2. |
 | 2.29 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Actualización de la URL de los Web Services publicados en el capítulo V y en el Anexo D. |
 | 2.30 | 2026-11-29 | Crispin Valdivia, Angel Gabriel | Evidencias de desarrollo, ejecución, documentación, despliegue y colaboración del Sprint 4 sobre los productos publicados. |
+| 2.31 | 2026-11-30 | Crispin Valdivia, Angel Gabriel | Registro del video de exposición de TB2 en el Anexo A. |
 
 <hr>
 
