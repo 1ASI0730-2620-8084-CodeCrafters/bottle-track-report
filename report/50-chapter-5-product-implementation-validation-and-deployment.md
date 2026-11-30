@@ -185,7 +185,7 @@ La aplicación web se publica en Vercel a partir de la rama `main` del repositor
 
 1. Importar el repositorio desde el panel de Vercel.
 2. Configurar el comando de construcción y el directorio de salida que corresponden a un proyecto de Vue.
-3. Registrar en el archivo `.env.production` la URL base del API, que apunta a los Web Services publicados en Railway (`https://bottle-track-web-services-production.up.railway.app/api/v1`). En el entorno de desarrollo (`.env.development`) la aplicación consume los Web Services locales en `http://localhost:5280/api/v1`.
+3. Registrar en el archivo `.env.production` la URL base del API, que apunta a los Web Services publicados en Railway (`https://bottle-track-web-services-production-b406cbc0.up.railway.app/api/v1`). En el entorno de desarrollo (`.env.development`) la aplicación consume los Web Services locales en `http://localhost:5280/api/v1`.
 4. Confirmar la publicación automática que Vercel ejecuta ante cada integración en `main`.
 
 Una vez publicada la aplicación, la URL definitiva se registra en los llamados a la acción de cada segmento objetivo del Landing Page, de modo que ambos productos queden enlazados.
@@ -1203,7 +1203,7 @@ Las capturas muestran la Frontend Web Application consumiendo los Web Services e
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review.
 
-Los Web Services se documentan con OpenAPI. ASP.NET Core genera el documento en `/openapi/v1.json` y Scalar lo presenta en `/scalar`, donde cada endpoint se puede ejecutar con sus parámetros y ver su respuesta. La documentación publicada se encuentra en https://bottle-track-web-services-production.up.railway.app/scalar. El repositorio es https://github.com/1ASI0730-2620-8084-CodeCrafters/bottle-track-web-services y los commits de cada contexto se registran en la sección 5.2.3.4.
+Los Web Services se documentan con OpenAPI. ASP.NET Core genera el documento en `/openapi/v1.json` y Scalar lo presenta en `/scalar`, donde cada endpoint se puede ejecutar con sus parámetros y ver su respuesta. La documentación publicada se encuentra en https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar. El repositorio es https://github.com/1ASI0730-2620-8084-CodeCrafters/bottle-track-web-services y los commits de cada contexto se registran en la sección 5.2.3.4.
 
 Todos los endpoints siguen las mismas convenciones:
 
@@ -1221,7 +1221,7 @@ Cada tabla indica el verbo HTTP, la ruta, el propósito, los parámetros de ruta
 
 **Identity and Access Management** (11 endpoints)
 
-Documentación publicada: [Tokens](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/tokens), [Organizations](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/organizations), [Users](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/users) y [Roles](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/roles).
+Documentación publicada: [Tokens](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/tokens), [Organizations](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/organizations), [Users](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/users) y [Roles](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/roles).
 
 <img src="assets/chapter5/sprint3/web-services-evidence/scalar-iam.png" alt="Scalar con los endpoints de Organizations, Roles, Tokens y Users expandidos" width="800">
 
@@ -1241,7 +1241,7 @@ Documentación publicada: [Tokens](https://bottle-track-web-services-production.
 
 **Fleet Management** (8 endpoints)
 
-Documentación publicada: [Vehicles](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/vehicles) y [Drivers](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/drivers).
+Documentación publicada: [Vehicles](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/vehicles) y [Drivers](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/drivers).
 
 <img src="assets/chapter5/sprint3/web-services-evidence/scalar-fleet.png" alt="Scalar con los endpoints de Drivers y Vehicles expandidos" width="800">
 
@@ -1258,7 +1258,7 @@ Documentación publicada: [Vehicles](https://bottle-track-web-services-productio
 
 **Operations and Routes** (8 endpoints)
 
-Documentación publicada: [TransportOperations](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/transportoperations) y [DeliveryPoints](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/deliverypoints).
+Documentación publicada: [TransportOperations](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/transportoperations) y [DeliveryPoints](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/deliverypoints).
 
 <img src="assets/chapter5/sprint3/web-services-evidence/scalar-operations.png" alt="Scalar con los endpoints de TransportOperations y DeliveryPoints expandidos" width="800">
 
@@ -1275,7 +1275,7 @@ Documentación publicada: [TransportOperations](https://bottle-track-web-service
 
 **IoT Monitoring** (9 endpoints)
 
-Documentación publicada: [IotDevices](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/iotdevices), [SensorReadings](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/sensorreadings) y [Alerts](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/alerts).
+Documentación publicada: [IotDevices](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/iotdevices), [SensorReadings](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/sensorreadings) y [Alerts](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/alerts).
 
 <img src="assets/chapter5/sprint3/web-services-evidence/scalar-iot.png" alt="Scalar con los endpoints de Alerts, IotDevices y SensorReadings expandidos" width="800">
 
@@ -1293,7 +1293,7 @@ Documentación publicada: [IotDevices](https://bottle-track-web-services-product
 
 **Incident Management** (5 endpoints)
 
-Documentación publicada: [Incidents](https://bottle-track-web-services-production.up.railway.app/scalar/#tag/incidents).
+Documentación publicada: [Incidents](https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar/#tag/incidents).
 
 <img src="assets/chapter5/sprint3/web-services-evidence/scalar-incidents.png" alt="Scalar con los endpoints de Incidents expandidos" width="800">
 
@@ -1354,7 +1354,7 @@ Si la contraseña no es correcta, la respuesta es `401 Unauthorized` con el deta
 | Frontend Web Application | bottle-track-web-application | Vercel | v1.2.0 | Consume los Web Services publicados en Railway. Incorpora el registro de una nueva empresa con su administrador y su plan de suscripción, y un pie de página con el enlace al Landing Page. |
 | Web Services | bottle-track-web-services | Railway | v2.0.0 | Publicado junto con su base de datos MySQL en Railway, con la configuración por variables de entorno descrita en la sección 5.1.4. La documentación se consulta con Scalar. |
 
-El Landing Page se encuentra en https://1asi0730-2620-8084-codecrafters.netlify.app/, la Web Application en https://frontend-web-aplication.vercel.app y los Web Services en https://bottle-track-web-services-production.up.railway.app, con su documentación en https://bottle-track-web-services-production.up.railway.app/scalar. Las tres direcciones se verificaron en la entrega de AV2.
+El Landing Page se encuentra en https://1asi0730-2620-8084-codecrafters.netlify.app/, la Web Application en https://frontend-web-aplication.vercel.app y los Web Services en https://bottle-track-web-services-production-b406cbc0.up.railway.app, con su documentación en https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar. Las tres direcciones se verificaron en la entrega de AV2.
 
 **Web Services en Railway.** La captura muestra el servicio `bottle-track-web-services` en el entorno `production` de Railway: su estado es **Online** y su despliegue más reciente figura como **Active** con el resultado *Deployment successful*. Railway lo generó a partir de la fusión de la rama `release/2.0.0` en GitHub, en la región US West y con una réplica.
 
