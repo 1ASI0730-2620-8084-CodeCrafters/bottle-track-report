@@ -185,7 +185,7 @@ La aplicación web se publica en Vercel a partir de la rama `main` del repositor
 
 1. Importar el repositorio desde el panel de Vercel.
 2. Configurar el comando de construcción y el directorio de salida que corresponden a un proyecto de Vue.
-3. Registrar en el archivo `.env.production` la URL base del API, que apunta a los Web Services publicados en Railway (`https://bottle-track-web-services-production.up.railway.app/api/v1`). En el entorno de desarrollo (`.env.development`) la aplicación consume los Web Services locales en `http://localhost:5280/api/v1`.
+3. Registrar en el archivo `.env.production` la URL base del API, que apunta a los Web Services publicados en Railway (`https://bottle-track-web-services-production-b406cbc0.up.railway.app/api/v1`). En el entorno de desarrollo (`.env.development`) la aplicación consume los Web Services locales en `http://localhost:5280/api/v1`.
 4. Confirmar la publicación automática que Vercel ejecuta ante cada integración en `main`.
 
 Una vez publicada la aplicación, la URL definitiva se registra en los llamados a la acción de cada segmento objetivo del Landing Page, de modo que ambos productos queden enlazados.
@@ -1354,7 +1354,7 @@ Si la contraseña no es correcta, la respuesta es `401 Unauthorized` con el deta
 | Frontend Web Application | bottle-track-web-application | Vercel | v1.2.0 | Consume los Web Services publicados en Railway. Incorpora el registro de una nueva empresa con su administrador y su plan de suscripción, y un pie de página con el enlace al Landing Page. |
 | Web Services | bottle-track-web-services | Railway | v2.0.0 | Publicado junto con su base de datos MySQL en Railway, con la configuración por variables de entorno descrita en la sección 5.1.4. La documentación se consulta con Scalar. |
 
-El Landing Page se encuentra en https://1asi0730-2620-8084-codecrafters.netlify.app/, la Web Application en https://frontend-web-aplication.vercel.app y los Web Services en https://bottle-track-web-services-production.up.railway.app, con su documentación en https://bottle-track-web-services-production.up.railway.app/scalar. Las tres direcciones se verificaron en la entrega de AV2.
+El Landing Page se encuentra en https://1asi0730-2620-8084-codecrafters.netlify.app/, la Web Application en https://frontend-web-aplication.vercel.app y los Web Services en https://bottle-track-web-services-production-b406cbc0.up.railway.app, con su documentación en https://bottle-track-web-services-production-b406cbc0.up.railway.app/scalar. Las tres direcciones se verificaron en la entrega de AV2.
 
 **Web Services en Railway.** La captura muestra el servicio `bottle-track-web-services` en el entorno `production` de Railway: su estado es **Online** y su despliegue más reciente figura como **Active** con el resultado *Deployment successful*. Railway lo generó a partir de la fusión de la rama `release/2.0.0` en GitHub, en la región US West y con una réplica.
 
